@@ -1,0 +1,1001 @@
+booking_id,customer_type,destination,travel_package,booking_channel,payment_method,booking_status,number_of_travelers,package_price,discount_amount,booking_date,travel_date
+BK1000,Group,Singapore,Luxury,Referral,Credit Card,Confirmed,8,38834,2441,2025-01-12,2025-07-06
+BK1001,Corporate,Singapore,Budget,Travel Fair,Cash,Cancelled,6,49474,1098,2025-02-04,2025-09-26
+BK1002,Family,Singapore,Standard,Walk-in,Cash,Confirmed,3,58066,5073,2025-08-16,2026-02-11
+BK1003,Corporate,Singapore,Luxury,Walk-in,Bank Transfer,Pending,6,25400,9697,2025-08-08,2025-04-23
+BK1004,Corporate,Hong Kong,Budget,Referral,Credit Card,Confirmed,1,140211,9318,2025-05-21,2026-01-22
+BK1005,Couple,Hong Kong,Budget,Referral,GCash,Cancelled,4,25345,8488,2025-01-23,2026-03-20
+BK1006,Family,South Korea,Premium,Website,Bank Transfer,Cancelled,6,48896,3787,2025-03-24,2025-10-31
+BK1007,Family,Japan,Premium,Referral,Credit Card,Pending,7,43899,2096,2025-08-17,2025-04-09
+BK1008,Family,Singapore,Luxury,Website,Cash,Cancelled,10,43229,2208,2025-12-10,2025-03-16
+BK1009,Corporate,South Korea,Standard,Walk-in,Credit Card,Pending,3,20583,5988,2025-03-21,2025-04-02
+BK1010,Group,Japan,Budget,Facebook,Cash,Confirmed,9,86537,175,2025-12-19,2025-06-03
+BK1011,Family,Australia,Luxury,Travel Fair,Credit Card,Confirmed,7,89807,7169,2025-10-17,2026-01-15
+BK1012,Corporate,Thailand,Budget,Walk-in,Bank Transfer,Pending,1,144648,6014,2025-11-27,2025-08-15
+BK1013,Couple,Hong Kong,Budget,Referral,Cash,Pending,2,127652,1667,2025-06-08,2025-12-27
+BK1014,Group,Australia,Standard,Travel Fair,Bank Transfer,Cancelled,1,86792,8867,2025-05-08,2026-03-16
+BK1015,Couple,Japan,Standard,Facebook,Bank Transfer,Confirmed,9,146300,1823,2025-07-09,2025-12-20
+BK1016,Group,Australia,Luxury,Facebook,Cash,Pending,9,52052,5147,2025-01-31,2025-05-22
+BK1017,Corporate,Thailand,Standard,Website,Cash,Confirmed,7,61032,1356,2025-12-25,2025-10-16
+BK1018,Solo,Japan,Standard,Travel Fair,GCash,Pending,10,48686,3072,2025-01-15,2025-04-30
+BK1019,Group,Australia,Luxury,Website,GCash,Confirmed,3,91981,3259,2025-11-09,2025-08-17
+BK1020,Couple,Hong Kong,Standard,Walk-in,GCash,Cancelled,5,113802,6199,2025-03-16,2025-11-09
+BK1021,Corporate,Hong Kong,Premium,Travel Fair,Bank Transfer,Confirmed,4,148881,546,2025-02-03,2025-08-19
+BK1022,Group,South Korea,Budget,Walk-in,Bank Transfer,Confirmed,7,57818,5231,2025-12-25,2025-05-10
+BK1023,Solo,Australia,Budget,Website,GCash,Confirmed,9,115422,7965,2025-07-15,2025-02-27
+BK1024,Solo,Singapore,Budget,Travel Fair,Bank Transfer,Confirmed,2,86927,2083,2025-11-27,2025-04-30
+BK1025,Family,Australia,Budget,Website,Bank Transfer,Confirmed,8,94465,2040,2025-01-29,2025-06-26
+BK1026,Family,Japan,Luxury,Travel Fair,Cash,Cancelled,9,128221,4534,2025-07-13,2025-08-01
+BK1027,Couple,Japan,Budget,Website,Cash,Pending,10,52333,1752,2025-01-16,2025-10-15
+BK1028,Group,Australia,Budget,Facebook,Bank Transfer,Confirmed,10,141457,9807,2025-03-18,2025-08-08
+BK1029,Group,Thailand,Budget,Website,GCash,Cancelled,9,31576,1849,2025-10-20,2025-09-28
+BK1030,Family,Hong Kong,Budget,Facebook,Credit Card,Confirmed,10,134875,2642,2025-03-22,2026-01-25
+BK1031,Group,Japan,Premium,Website,GCash,Confirmed,7,54405,1600,2025-05-04,2026-02-22
+BK1032,Group,Hong Kong,Budget,Travel Fair,Credit Card,Pending,9,109000,4402,2025-01-19,2025-08-15
+BK1033,Solo,Japan,Premium,Travel Fair,GCash,Confirmed,9,46601,3799,2025-04-12,2025-11-24
+BK1034,Family,South Korea,Luxury,Travel Fair,Cash,Cancelled,3,82946,618,2025-03-18,2025-07-15
+BK1035,Corporate,Singapore,Standard,Referral,Bank Transfer,Cancelled,4,67116,1132,2025-08-17,2025-12-04
+BK1036,Family,Japan,Budget,Walk-in,Bank Transfer,Pending,2,119186,5491,2025-10-24,2025-10-29
+BK1037,Corporate,Hong Kong,Standard,Travel Fair,Cash,Confirmed,10,77894,5795,2025-07-22,2025-02-08
+BK1038,Solo,South Korea,Standard,Facebook,Credit Card,Cancelled,3,22465,7633,2025-03-02,2025-03-10
+BK1039,Couple,Japan,Luxury,Travel Fair,Credit Card,Confirmed,5,71754,1487,2025-01-26,2025-05-25
+BK1040,Group,Thailand,Standard,Referral,Credit Card,Confirmed,5,107850,7848,2025-03-12,2026-01-05
+BK1041,Solo,Singapore,Premium,Facebook,Cash,Confirmed,6,124765,5009,2025-04-13,2025-03-28
+BK1042,Group,Japan,Standard,Referral,Credit Card,Pending,7,107691,9749,2025-11-22,2026-01-25
+BK1043,Couple,South Korea,Standard,Facebook,Cash,Confirmed,7,53871,2113,2025-12-29,2025-06-18
+BK1044,Couple,Thailand,Standard,Website,GCash,Cancelled,1,44511,1044,2025-06-06,2025-05-13
+BK1045,Solo,Australia,Budget,Walk-in,GCash,Confirmed,2,95960,2431,2025-12-29,2025-12-31
+BK1046,Couple,South Korea,Budget,Walk-in,Cash,Cancelled,9,80776,7979,2025-12-25,2025-07-27
+BK1047,Corporate,South Korea,Premium,Referral,Bank Transfer,Confirmed,10,59462,1582,2025-07-13,2025-07-19
+BK1048,Couple,Thailand,Premium,Walk-in,GCash,Cancelled,2,47574,1308,2025-10-02,2026-01-05
+BK1049,Group,South Korea,Budget,Referral,Credit Card,Cancelled,6,117072,4917,2025-11-20,2025-11-13
+BK1050,Group,Thailand,Premium,Referral,Cash,Confirmed,1,93282,8793,2025-07-05,2025-10-19
+BK1051,Group,Japan,Budget,Referral,Credit Card,Confirmed,3,124779,1620,2025-11-22,2026-02-10
+BK1052,Group,Thailand,Luxury,Walk-in,Credit Card,Cancelled,2,33557,7503,2025-04-23,2025-09-11
+BK1053,Corporate,Thailand,Standard,Referral,Bank Transfer,Pending,3,87104,4766,2025-11-09,2025-08-18
+BK1054,Family,Singapore,Standard,Walk-in,Credit Card,Confirmed,5,137013,5362,2025-06-14,2025-08-30
+BK1055,Solo,Thailand,Premium,Referral,Bank Transfer,Pending,10,56081,5192,2025-03-02,2025-11-14
+BK1056,Group,Thailand,Budget,Travel Fair,GCash,Confirmed,6,134181,6622,2025-04-02,2025-07-30
+BK1057,Couple,Australia,Budget,Referral,Cash,Confirmed,9,42094,6093,2025-10-13,2025-10-08
+BK1058,Group,Japan,Premium,Facebook,Credit Card,Confirmed,10,81766,6704,2025-06-02,2025-09-19
+BK1059,Couple,Singapore,Budget,Referral,Cash,Confirmed,4,98053,100,2025-08-13,2025-02-23
+BK1060,Couple,Australia,Luxury,Website,Credit Card,Pending,7,16301,6657,2025-05-07,2025-03-20
+BK1061,Group,Hong Kong,Standard,Referral,Cash,Confirmed,6,96463,5875,2025-07-12,2025-05-20
+BK1062,Corporate,Japan,Premium,Facebook,Credit Card,Cancelled,2,39466,4271,2025-04-25,2025-11-23
+BK1063,Couple,Japan,Premium,Facebook,Credit Card,Cancelled,10,41081,237,2025-09-19,2025-02-06
+BK1064,Couple,Hong Kong,Budget,Walk-in,Credit Card,Pending,8,39354,7226,2025-01-18,2025-03-10
+BK1065,Group,Thailand,Premium,Travel Fair,Credit Card,Confirmed,7,108297,8032,2025-01-10,2025-07-19
+BK1066,Couple,Australia,Luxury,Referral,Credit Card,Cancelled,7,33300,5218,2025-04-02,2026-01-22
+BK1067,Couple,South Korea,Budget,Walk-in,Credit Card,Pending,8,79384,4025,2025-05-19,2025-11-10
+BK1068,Group,Singapore,Budget,Travel Fair,Credit Card,Confirmed,1,110027,6073,2025-11-29,2025-08-22
+BK1069,Group,South Korea,Budget,Referral,Credit Card,Cancelled,1,136684,2542,2025-12-23,2025-12-22
+BK1070,Solo,Hong Kong,Budget,Website,Credit Card,Cancelled,8,75892,1537,2025-12-06,2025-12-10
+BK1071,Corporate,Japan,Luxury,Referral,Cash,Pending,4,50525,754,2025-02-21,2025-10-31
+BK1072,Corporate,Japan,Budget,Facebook,Bank Transfer,Confirmed,5,21464,7396,2025-07-14,2025-10-02
+BK1073,Couple,Singapore,Premium,Facebook,Credit Card,Confirmed,8,31562,7823,2025-07-25,2025-12-24
+BK1074,Corporate,Japan,Luxury,Website,Bank Transfer,Cancelled,5,122392,5507,2025-10-14,2025-03-19
+BK1075,Couple,Japan,Standard,Walk-in,Credit Card,Cancelled,10,70514,4235,2025-04-03,2025-10-07
+BK1076,Solo,Singapore,Standard,Travel Fair,Credit Card,Cancelled,4,128428,540,2025-11-05,2025-04-20
+BK1077,Group,Australia,Premium,Referral,Cash,Confirmed,6,127564,5510,2025-05-25,2025-05-21
+BK1078,Group,Australia,Premium,Facebook,GCash,Pending,5,123047,8461,2025-03-27,2025-02-13
+BK1079,Group,Singapore,Luxury,Walk-in,GCash,Pending,7,47634,7926,2025-06-02,2026-03-02
+BK1080,Corporate,Hong Kong,Standard,Website,Cash,Confirmed,10,15060,5131,2025-01-02,2026-02-15
+BK1081,Solo,Japan,Standard,Facebook,Bank Transfer,Pending,7,24269,8697,2025-12-08,2026-01-31
+BK1082,Corporate,Japan,Standard,Website,GCash,Cancelled,4,38065,1129,2025-09-17,2025-05-01
+BK1083,Corporate,Hong Kong,Standard,Referral,Cash,Pending,5,17895,3145,2025-06-13,2026-01-08
+BK1084,Solo,Australia,Standard,Travel Fair,Cash,Pending,3,95859,8553,2025-01-06,2026-01-14
+BK1085,Solo,Thailand,Budget,Facebook,GCash,Pending,4,119127,3720,2025-05-29,2025-11-07
+BK1086,Solo,Thailand,Premium,Facebook,Bank Transfer,Cancelled,4,111426,9648,2025-07-24,2025-09-09
+BK1087,Solo,Thailand,Budget,Referral,Cash,Confirmed,3,26962,4067,2025-04-28,2025-04-14
+BK1088,Group,Australia,Standard,Walk-in,Credit Card,Cancelled,10,48302,4195,2025-03-30,2025-09-22
+BK1089,Family,Australia,Luxury,Travel Fair,Bank Transfer,Confirmed,5,100382,9873,2025-06-03,2025-10-18
+BK1090,Family,Hong Kong,Luxury,Facebook,Bank Transfer,Confirmed,5,19011,9244,2025-06-16,2025-05-24
+BK1091,Solo,Japan,Standard,Travel Fair,GCash,Confirmed,7,144716,7281,2025-06-10,2025-03-18
+BK1092,Family,Hong Kong,Standard,Facebook,GCash,Pending,4,34782,2509,2025-09-27,2025-11-01
+BK1093,Family,Hong Kong,Luxury,Travel Fair,Credit Card,Pending,4,135654,5016,2025-02-25,2025-03-15
+BK1094,Solo,Australia,Budget,Website,Cash,Confirmed,9,24196,6533,2025-08-16,2025-08-27
+BK1095,Family,Thailand,Budget,Facebook,GCash,Confirmed,6,58459,4727,2025-12-03,2026-03-24
+BK1096,Corporate,South Korea,Standard,Travel Fair,GCash,Pending,4,102245,681,2025-05-29,2026-01-15
+BK1097,Couple,Japan,Budget,Walk-in,Bank Transfer,Cancelled,2,93863,3932,2025-02-15,2025-05-14
+BK1098,Couple,Australia,Luxury,Website,GCash,Confirmed,6,138206,5560,2025-05-24,2025-06-04
+BK1099,Solo,Thailand,Budget,Website,GCash,Cancelled,2,116010,4016,2025-08-26,2025-02-10
+BK1100,Group,South Korea,Standard,Walk-in,GCash,Pending,5,47769,7339,2025-09-29,2025-12-26
+BK1101,Solo,South Korea,Luxury,Travel Fair,GCash,Confirmed,6,122529,719,2025-04-30,2025-08-06
+BK1102,Group,Australia,Budget,Referral,Bank Transfer,Cancelled,4,39700,74,2025-12-06,2025-03-03
+BK1103,Couple,Singapore,Premium,Walk-in,Credit Card,Cancelled,3,20269,9485,2025-08-08,2025-07-06
+BK1104,Solo,Japan,Luxury,Travel Fair,Credit Card,Cancelled,7,136631,4157,2025-01-08,2025-04-01
+BK1105,Corporate,South Korea,Luxury,Walk-in,Cash,Pending,2,58880,8511,2025-12-10,2025-10-07
+BK1106,Family,Australia,Premium,Walk-in,GCash,Pending,6,129003,2149,2025-10-02,2026-02-22
+BK1107,Group,Australia,Premium,Facebook,Bank Transfer,Cancelled,4,64589,9644,2025-12-19,2026-02-09
+BK1108,Family,Thailand,Luxury,Travel Fair,Cash,Cancelled,6,50897,9747,2025-03-07,2025-10-28
+BK1109,Family,Singapore,Premium,Referral,Cash,Pending,4,29380,6713,2025-03-20,2025-09-05
+BK1110,Solo,Japan,Standard,Facebook,Credit Card,Cancelled,4,85934,4207,2025-03-27,2026-03-06
+BK1111,Family,Hong Kong,Standard,Walk-in,Bank Transfer,Cancelled,4,70830,7141,2025-05-04,2025-02-02
+BK1112,Corporate,Thailand,Standard,Walk-in,Bank Transfer,Pending,9,20529,8652,2025-07-21,2025-02-24
+BK1113,Family,South Korea,Luxury,Walk-in,Bank Transfer,Cancelled,7,109598,9078,2025-05-30,2025-08-25
+BK1114,Solo,South Korea,Premium,Travel Fair,Credit Card,Cancelled,3,97987,3936,2025-02-15,2025-12-17
+BK1115,Corporate,Thailand,Premium,Travel Fair,Credit Card,Cancelled,3,64178,9307,2025-04-23,2025-08-18
+BK1116,Couple,Australia,Budget,Facebook,Credit Card,Pending,6,136952,1075,2025-04-01,2026-01-22
+BK1117,Family,South Korea,Budget,Referral,Credit Card,Cancelled,6,54886,3876,2025-05-21,2025-05-25
+BK1118,Solo,Singapore,Premium,Facebook,Credit Card,Pending,4,64699,4615,2025-10-16,2025-11-07
+BK1119,Couple,Japan,Premium,Website,GCash,Pending,9,91396,7265,2025-08-06,2025-07-05
+BK1120,Couple,Singapore,Premium,Walk-in,GCash,Confirmed,4,105678,6379,2025-03-18,2025-07-15
+BK1121,Group,South Korea,Luxury,Walk-in,Bank Transfer,Confirmed,9,40279,9118,2025-11-30,2025-09-10
+BK1122,Corporate,Hong Kong,Premium,Walk-in,Cash,Cancelled,4,125776,4652,2025-06-01,2025-05-02
+BK1123,Family,Japan,Budget,Facebook,Bank Transfer,Pending,2,116444,6792,2025-11-19,2025-07-17
+BK1124,Solo,Japan,Luxury,Facebook,Cash,Confirmed,2,121300,9247,2025-08-27,2025-08-26
+BK1125,Group,Thailand,Premium,Walk-in,Credit Card,Cancelled,5,128793,7456,2025-04-25,2025-11-09
+BK1126,Corporate,Thailand,Budget,Facebook,Cash,Confirmed,4,131278,4674,2025-11-15,2025-04-06
+BK1127,Group,Hong Kong,Luxury,Travel Fair,Bank Transfer,Confirmed,7,118247,541,2025-04-04,2026-02-11
+BK1128,Corporate,Australia,Premium,Travel Fair,Bank Transfer,Pending,5,23997,2161,2025-02-17,2025-02-04
+BK1129,Corporate,Japan,Premium,Facebook,Cash,Pending,6,121102,2251,2025-07-10,2025-07-07
+BK1130,Family,Hong Kong,Premium,Walk-in,GCash,Confirmed,10,100711,9244,2025-01-12,2025-10-07
+BK1131,Corporate,Thailand,Luxury,Facebook,Credit Card,Confirmed,4,131045,4569,2025-06-05,2025-10-15
+BK1132,Group,Thailand,Budget,Facebook,Credit Card,Pending,2,55860,2744,2025-06-21,2025-09-23
+BK1133,Corporate,Japan,Budget,Facebook,Bank Transfer,Cancelled,10,18225,6041,2025-10-23,2025-12-03
+BK1134,Family,Singapore,Standard,Website,GCash,Pending,9,125114,4675,2025-06-26,2026-02-01
+BK1135,Family,South Korea,Premium,Travel Fair,Cash,Confirmed,10,128218,1560,2025-12-07,2026-03-02
+BK1136,Group,Thailand,Standard,Referral,Credit Card,Cancelled,7,115764,1164,2025-02-26,2025-04-15
+BK1137,Couple,Australia,Standard,Referral,GCash,Confirmed,4,122041,5419,2025-12-09,2025-08-06
+BK1138,Couple,Australia,Budget,Website,Credit Card,Cancelled,3,127224,2722,2025-12-06,2025-04-03
+BK1139,Corporate,Thailand,Luxury,Facebook,GCash,Confirmed,10,78656,470,2025-07-22,2026-01-03
+BK1140,Solo,Singapore,Luxury,Website,GCash,Cancelled,3,91290,9608,2025-07-04,2025-07-14
+BK1141,Corporate,Singapore,Budget,Website,Bank Transfer,Cancelled,9,71633,1468,2025-05-01,2025-03-28
+BK1142,Group,Hong Kong,Luxury,Walk-in,Credit Card,Confirmed,5,41655,7925,2025-08-14,2025-05-22
+BK1143,Group,Australia,Standard,Travel Fair,Cash,Cancelled,3,136118,808,2025-07-21,2025-09-06
+BK1144,Group,Hong Kong,Premium,Referral,Bank Transfer,Pending,5,18114,8363,2025-11-26,2025-09-28
+BK1145,Group,Australia,Budget,Facebook,Bank Transfer,Confirmed,2,41502,6719,2025-12-29,2025-02-21
+BK1146,Group,South Korea,Premium,Referral,Cash,Pending,4,64768,5073,2025-12-22,2025-06-21
+BK1147,Family,South Korea,Luxury,Referral,Bank Transfer,Confirmed,10,63128,8012,2025-08-04,2025-10-23
+BK1148,Couple,Japan,Premium,Travel Fair,GCash,Cancelled,2,98123,1645,2025-02-12,2025-06-19
+BK1149,Group,Hong Kong,Luxury,Referral,GCash,Cancelled,2,123255,8249,2025-01-23,2025-04-11
+BK1150,Solo,Thailand,Luxury,Referral,Credit Card,Cancelled,8,18174,1129,2025-06-04,2026-02-20
+BK1151,Solo,Hong Kong,Standard,Website,Credit Card,Confirmed,1,132769,1353,2025-07-05,2025-05-29
+BK1152,Solo,Thailand,Luxury,Travel Fair,Cash,Pending,7,50398,767,2025-09-06,2025-08-17
+BK1153,Solo,Singapore,Standard,Walk-in,Credit Card,Pending,5,138549,3895,2025-08-25,2025-08-24
+BK1154,Family,Hong Kong,Standard,Facebook,GCash,Confirmed,8,87635,8874,2025-10-20,2025-09-02
+BK1155,Solo,Singapore,Standard,Referral,Cash,Confirmed,1,38760,3454,2025-05-14,2025-03-28
+BK1156,Group,South Korea,Budget,Facebook,Cash,Pending,7,145674,7329,2025-11-17,2025-11-14
+BK1157,Corporate,South Korea,Budget,Walk-in,Credit Card,Pending,5,29130,1790,2025-01-22,2025-11-20
+BK1158,Solo,Japan,Luxury,Facebook,GCash,Pending,4,122215,9669,2025-12-27,2025-07-25
+BK1159,Family,Hong Kong,Standard,Walk-in,Cash,Pending,7,103095,885,2025-03-29,2026-01-13
+BK1160,Family,Singapore,Budget,Website,GCash,Confirmed,10,75942,7734,2025-06-02,2026-02-05
+BK1161,Solo,Thailand,Standard,Referral,GCash,Confirmed,2,113970,3906,2025-05-05,2025-06-08
+BK1162,Corporate,South Korea,Premium,Walk-in,GCash,Cancelled,1,97203,4492,2025-03-20,2026-02-13
+BK1163,Solo,South Korea,Premium,Facebook,Credit Card,Pending,1,103177,9730,2025-12-12,2025-12-22
+BK1164,Family,Thailand,Premium,Referral,Bank Transfer,Cancelled,1,87902,2073,2025-02-20,2025-11-19
+BK1165,Couple,Singapore,Luxury,Website,Bank Transfer,Confirmed,5,107172,312,2025-08-04,2025-11-15
+BK1166,Group,Singapore,Standard,Referral,Cash,Confirmed,10,35056,6269,2025-06-25,2025-09-14
+BK1167,Family,Hong Kong,Premium,Walk-in,GCash,Cancelled,7,70739,5317,2025-12-24,2025-04-05
+BK1168,Solo,Hong Kong,Budget,Website,Credit Card,Pending,2,96685,810,2025-09-10,2025-03-20
+BK1169,Group,Australia,Premium,Facebook,GCash,Pending,10,63639,6841,2025-09-03,2025-08-21
+BK1170,Solo,Australia,Premium,Website,GCash,Pending,8,15992,2032,2025-08-15,2026-01-03
+BK1171,Solo,Japan,Premium,Website,Credit Card,Pending,4,87394,9699,2025-04-16,2026-03-21
+BK1172,Couple,South Korea,Luxury,Travel Fair,Bank Transfer,Cancelled,3,82657,7129,2025-07-12,2026-03-12
+BK1173,Group,Hong Kong,Budget,Website,GCash,Cancelled,10,42160,2705,2025-11-12,2025-04-01
+BK1174,Group,Singapore,Standard,Website,GCash,Confirmed,8,60156,8788,2025-10-29,2026-03-04
+BK1175,Couple,Thailand,Budget,Referral,Bank Transfer,Pending,2,101442,2147,2025-02-05,2025-10-15
+BK1176,Family,Singapore,Standard,Facebook,Credit Card,Pending,3,132925,615,2025-07-23,2025-04-06
+BK1177,Solo,South Korea,Luxury,Referral,Cash,Pending,3,19136,947,2025-09-24,2025-09-27
+BK1178,Corporate,Australia,Luxury,Referral,Bank Transfer,Cancelled,10,76868,5677,2025-09-25,2025-11-16
+BK1179,Solo,Singapore,Luxury,Walk-in,Cash,Pending,1,97263,4651,2025-06-19,2025-03-10
+BK1180,Solo,Japan,Luxury,Referral,Cash,Cancelled,6,47167,7866,2025-02-08,2025-02-25
+BK1181,Family,South Korea,Standard,Travel Fair,Bank Transfer,Pending,2,125957,2013,2025-05-19,2026-03-17
+BK1182,Solo,Australia,Premium,Travel Fair,GCash,Pending,1,30479,3697,2025-10-19,2025-03-31
+BK1183,Couple,Thailand,Standard,Walk-in,Cash,Confirmed,2,134392,490,2025-02-21,2026-03-24
+BK1184,Couple,Australia,Budget,Facebook,Cash,Pending,6,34585,4350,2025-10-14,2026-01-23
+BK1185,Group,Japan,Luxury,Facebook,Credit Card,Pending,4,41619,2428,2025-10-16,2026-02-18
+BK1186,Corporate,South Korea,Luxury,Referral,GCash,Confirmed,6,90069,4987,2025-05-21,2025-11-24
+BK1187,Solo,Thailand,Budget,Referral,Cash,Cancelled,9,54895,8733,2025-05-26,2025-07-08
+BK1188,Solo,Japan,Standard,Referral,Credit Card,Cancelled,10,18720,9479,2025-11-10,2025-03-29
+BK1189,Family,Australia,Premium,Facebook,GCash,Pending,10,34267,9825,2025-07-03,2025-03-20
+BK1190,Couple,Japan,Premium,Website,Bank Transfer,Cancelled,8,68364,4920,2025-06-01,2025-12-25
+BK1191,Corporate,South Korea,Budget,Travel Fair,Bank Transfer,Pending,1,66567,2926,2025-07-20,2025-03-28
+BK1192,Group,Hong Kong,Premium,Website,Credit Card,Confirmed,8,106229,9544,2025-05-08,2025-04-06
+BK1193,Couple,Japan,Standard,Website,Bank Transfer,Confirmed,9,93518,7282,2025-10-14,2025-10-26
+BK1194,Group,Japan,Standard,Facebook,Cash,Pending,6,97844,4376,2025-11-07,2025-04-10
+BK1195,Family,Australia,Budget,Website,GCash,Confirmed,10,105697,9490,2025-09-10,2025-09-04
+BK1196,Family,Australia,Standard,Walk-in,Cash,Confirmed,5,72196,4868,2025-09-23,2026-02-25
+BK1197,Solo,Thailand,Luxury,Referral,Cash,Pending,6,130600,6986,2025-07-07,2025-04-30
+BK1198,Corporate,Australia,Budget,Walk-in,Bank Transfer,Pending,6,115625,6862,2025-08-18,2025-11-08
+BK1199,Group,Singapore,Standard,Travel Fair,Cash,Confirmed,9,146567,4423,2025-09-28,2025-10-15
+BK1200,Couple,South Korea,Budget,Referral,Bank Transfer,Cancelled,4,59755,6870,2025-09-16,2025-07-10
+BK1201,Family,South Korea,Premium,Website,GCash,Cancelled,2,48324,8159,2025-10-26,2025-09-22
+BK1202,Solo,Hong Kong,Standard,Travel Fair,GCash,Pending,9,93929,2073,2025-07-17,2025-06-11
+BK1203,Solo,Hong Kong,Luxury,Referral,Cash,Pending,2,147624,6170,2025-11-19,2025-03-21
+BK1204,Group,South Korea,Standard,Website,Credit Card,Cancelled,10,66272,701,2025-02-25,2025-06-27
+BK1205,Family,Hong Kong,Budget,Walk-in,Bank Transfer,Confirmed,9,89462,8113,2025-11-15,2025-12-13
+BK1206,Corporate,Thailand,Budget,Referral,Bank Transfer,Cancelled,2,69675,6825,2025-07-22,2026-03-20
+BK1207,Family,Australia,Standard,Website,Cash,Cancelled,8,88591,7867,2025-09-28,2025-02-02
+BK1208,Group,South Korea,Luxury,Walk-in,Bank Transfer,Cancelled,9,47363,4264,2025-04-19,2025-12-26
+BK1209,Group,Hong Kong,Luxury,Travel Fair,Bank Transfer,Cancelled,10,92004,7968,2025-04-26,2025-06-25
+BK1210,Family,South Korea,Luxury,Travel Fair,Credit Card,Pending,9,55718,8146,2025-04-02,2026-02-01
+BK1211,Group,Singapore,Budget,Travel Fair,Credit Card,Pending,10,128627,7776,2025-05-18,2026-03-27
+BK1212,Family,Japan,Standard,Travel Fair,Cash,Confirmed,9,41870,8558,2025-10-30,2025-04-02
+BK1213,Couple,Australia,Premium,Facebook,Credit Card,Confirmed,2,52394,8719,2025-02-26,2025-10-31
+BK1214,Family,South Korea,Budget,Referral,Cash,Confirmed,4,67057,4886,2025-02-19,2025-03-21
+BK1215,Family,Japan,Luxury,Referral,GCash,Confirmed,7,94795,3935,2025-03-12,2025-12-29
+BK1216,Group,Hong Kong,Standard,Facebook,Cash,Cancelled,2,95409,4619,2025-03-23,2026-03-11
+BK1217,Group,Japan,Luxury,Website,GCash,Pending,1,28016,5191,2025-04-15,2025-06-11
+BK1218,Solo,Australia,Premium,Website,Cash,Pending,3,57137,6875,2025-03-29,2025-03-15
+BK1219,Solo,South Korea,Luxury,Travel Fair,Bank Transfer,Confirmed,4,146225,7856,2025-01-02,2025-03-29
+BK1220,Couple,Singapore,Luxury,Walk-in,Credit Card,Confirmed,8,27379,5401,2025-12-26,2025-03-22
+BK1221,Solo,Hong Kong,Premium,Website,GCash,Cancelled,6,136169,3022,2025-03-25,2025-07-28
+BK1222,Family,South Korea,Standard,Walk-in,Cash,Cancelled,2,141082,5738,2025-02-12,2025-11-20
+BK1223,Group,Australia,Budget,Referral,Credit Card,Confirmed,9,128089,5984,2025-06-03,2025-03-18
+BK1224,Solo,Hong Kong,Standard,Walk-in,Cash,Pending,2,26049,1770,2025-11-23,2025-07-20
+BK1225,Solo,Thailand,Premium,Referral,Credit Card,Pending,5,146858,9969,2025-04-04,2025-10-29
+BK1226,Couple,Japan,Luxury,Facebook,Credit Card,Pending,4,137784,8989,2025-10-25,2026-03-24
+BK1227,Couple,Australia,Standard,Facebook,Cash,Confirmed,7,62691,3215,2025-05-13,2026-01-02
+BK1228,Family,Thailand,Budget,Travel Fair,GCash,Pending,8,72986,6694,2025-03-06,2025-06-19
+BK1229,Group,South Korea,Premium,Website,GCash,Cancelled,5,109774,2976,2025-10-17,2025-10-05
+BK1230,Couple,Singapore,Standard,Travel Fair,Bank Transfer,Cancelled,10,120315,3737,2025-09-14,2025-06-28
+BK1231,Solo,Hong Kong,Budget,Referral,Credit Card,Confirmed,5,72204,9903,2025-08-01,2025-09-18
+BK1232,Group,Japan,Premium,Travel Fair,Bank Transfer,Cancelled,2,35085,752,2025-05-28,2025-11-07
+BK1233,Group,Hong Kong,Budget,Walk-in,Bank Transfer,Confirmed,8,48980,1392,2025-03-02,2025-06-05
+BK1234,Solo,South Korea,Premium,Referral,Cash,Pending,2,71117,6789,2025-05-29,2025-08-11
+BK1235,Couple,Hong Kong,Luxury,Facebook,Cash,Pending,10,30896,677,2025-03-29,2026-02-09
+BK1236,Solo,Japan,Standard,Website,Cash,Pending,6,104353,105,2025-11-20,2025-04-21
+BK1237,Group,South Korea,Budget,Referral,Credit Card,Cancelled,8,44813,4753,2025-10-05,2025-05-05
+BK1238,Corporate,Hong Kong,Premium,Referral,Cash,Confirmed,6,80679,1946,2025-03-23,2025-09-14
+BK1239,Corporate,Singapore,Budget,Walk-in,Cash,Pending,4,18228,5544,2025-05-09,2025-04-06
+BK1240,Family,Australia,Budget,Website,Credit Card,Confirmed,4,26397,1095,2025-10-13,2025-04-29
+BK1241,Solo,South Korea,Standard,Facebook,Credit Card,Pending,6,52011,6985,2025-12-19,2025-04-29
+BK1242,Solo,Australia,Luxury,Referral,GCash,Cancelled,4,94183,1782,2025-10-07,2025-08-20
+BK1243,Family,South Korea,Budget,Referral,Cash,Cancelled,8,108254,4541,2025-09-27,2025-09-02
+BK1244,Family,Singapore,Premium,Walk-in,Cash,Confirmed,9,57317,3257,2025-10-19,2025-08-23
+BK1245,Family,Australia,Premium,Travel Fair,Cash,Cancelled,1,117489,6213,2025-07-22,2026-03-08
+BK1246,Group,Thailand,Luxury,Facebook,GCash,Cancelled,4,55096,4869,2025-01-24,2026-02-17
+BK1247,Solo,Japan,Premium,Website,Cash,Confirmed,4,68785,1561,2025-12-17,2025-04-30
+BK1248,Group,Thailand,Luxury,Referral,GCash,Pending,2,67344,4006,2025-11-07,2025-04-02
+BK1249,Family,Hong Kong,Premium,Referral,Bank Transfer,Cancelled,6,135382,9867,2025-07-27,2025-10-29
+BK1250,Solo,Singapore,Standard,Facebook,GCash,Confirmed,3,125489,9314,2025-10-07,2025-05-05
+BK1251,Group,Thailand,Budget,Travel Fair,Bank Transfer,Cancelled,7,26549,3981,2025-07-24,2025-12-04
+BK1252,Group,South Korea,Standard,Referral,Cash,Cancelled,5,40739,9493,2025-06-01,2025-02-27
+BK1253,Family,Hong Kong,Budget,Facebook,Bank Transfer,Cancelled,4,36209,5682,2025-01-26,2025-09-02
+BK1254,Solo,Hong Kong,Budget,Walk-in,GCash,Cancelled,5,122051,5782,2025-07-13,2025-04-15
+BK1255,Family,Thailand,Budget,Travel Fair,Credit Card,Confirmed,8,30116,943,2025-12-02,2025-04-02
+BK1256,Solo,Thailand,Standard,Website,Bank Transfer,Confirmed,3,35045,4550,2025-08-26,2025-08-05
+BK1257,Corporate,Singapore,Budget,Referral,Bank Transfer,Confirmed,7,50709,9137,2025-11-17,2025-03-03
+BK1258,Couple,Japan,Standard,Facebook,Cash,Cancelled,6,58617,600,2025-03-16,2025-09-07
+BK1259,Couple,Thailand,Luxury,Walk-in,GCash,Cancelled,1,134779,6376,2025-06-12,2025-02-12
+BK1260,Couple,Thailand,Premium,Website,Bank Transfer,Cancelled,7,57919,9609,2025-10-26,2025-11-29
+BK1261,Family,Australia,Premium,Facebook,Bank Transfer,Confirmed,7,98521,1524,2025-01-29,2026-03-22
+BK1262,Corporate,South Korea,Budget,Facebook,Bank Transfer,Cancelled,1,21447,3766,2025-06-14,2025-03-04
+BK1263,Solo,Australia,Standard,Website,Bank Transfer,Pending,9,20499,250,2025-12-03,2025-07-10
+BK1264,Group,Australia,Premium,Walk-in,Credit Card,Cancelled,6,54041,9736,2025-07-05,2025-09-25
+BK1265,Solo,Hong Kong,Standard,Walk-in,GCash,Pending,2,46315,78,2025-02-23,2025-09-15
+BK1266,Group,Japan,Standard,Travel Fair,Cash,Cancelled,5,147371,3123,2025-10-22,2025-07-31
+BK1267,Solo,South Korea,Budget,Referral,Cash,Confirmed,4,135506,9089,2025-02-11,2025-12-14
+BK1268,Corporate,Singapore,Premium,Website,Credit Card,Cancelled,7,106647,7064,2025-10-12,2025-03-18
+BK1269,Group,Singapore,Budget,Website,GCash,Pending,8,47355,8417,2025-05-18,2026-01-07
+BK1270,Family,Thailand,Budget,Website,Bank Transfer,Pending,1,88805,1209,2025-07-06,2025-04-21
+BK1271,Solo,Thailand,Premium,Walk-in,Credit Card,Cancelled,5,83367,5153,2025-07-23,2025-06-15
+BK1272,Solo,Singapore,Premium,Referral,GCash,Pending,3,124906,4898,2025-02-11,2025-10-18
+BK1273,Group,Thailand,Luxury,Travel Fair,Bank Transfer,Pending,1,132409,2178,2025-12-16,2025-12-05
+BK1274,Family,Japan,Luxury,Facebook,Credit Card,Confirmed,3,92355,7610,2025-10-15,2025-10-05
+BK1275,Family,Australia,Standard,Facebook,GCash,Cancelled,6,131220,8895,2025-01-26,2025-07-09
+BK1276,Corporate,Thailand,Premium,Website,Cash,Cancelled,7,102173,2544,2025-02-25,2025-08-22
+BK1277,Family,Hong Kong,Luxury,Referral,Cash,Cancelled,8,16996,5522,2025-09-10,2025-05-23
+BK1278,Family,Thailand,Standard,Walk-in,GCash,Pending,4,59387,2370,2025-05-02,2025-11-19
+BK1279,Family,South Korea,Standard,Referral,Cash,Cancelled,3,18089,3281,2025-04-16,2025-12-07
+BK1280,Couple,Japan,Standard,Referral,GCash,Cancelled,5,113827,4710,2025-05-10,2025-05-30
+BK1281,Corporate,South Korea,Luxury,Walk-in,Bank Transfer,Confirmed,9,35659,328,2025-12-03,2026-02-18
+BK1282,Solo,South Korea,Premium,Website,GCash,Confirmed,6,60178,5579,2025-06-07,2025-02-17
+BK1283,Group,Hong Kong,Budget,Referral,Bank Transfer,Confirmed,9,110965,4228,2025-08-19,2025-12-28
+BK1284,Solo,Japan,Standard,Facebook,Credit Card,Pending,6,96268,6794,2025-11-04,2026-03-21
+BK1285,Corporate,Japan,Luxury,Walk-in,GCash,Cancelled,2,100042,120,2025-04-01,2025-09-15
+BK1286,Group,Japan,Luxury,Travel Fair,Credit Card,Confirmed,5,121471,6749,2025-01-22,2026-01-27
+BK1287,Corporate,Japan,Budget,Website,Cash,Confirmed,9,85111,964,2025-10-17,2026-03-13
+BK1288,Family,Japan,Budget,Walk-in,Bank Transfer,Confirmed,8,115435,4224,2025-04-20,2025-05-28
+BK1289,Group,Hong Kong,Luxury,Travel Fair,GCash,Cancelled,7,104242,3675,2025-02-18,2025-03-15
+BK1290,Family,Thailand,Premium,Travel Fair,Credit Card,Cancelled,1,128204,5694,2025-05-09,2026-02-03
+BK1291,Solo,South Korea,Budget,Referral,Bank Transfer,Cancelled,4,32199,2076,2025-03-14,2025-05-26
+BK1292,Solo,Japan,Luxury,Referral,Bank Transfer,Pending,7,75038,6865,2025-12-06,2025-11-10
+BK1293,Group,Thailand,Budget,Referral,Cash,Pending,7,72786,5643,2025-02-22,2025-03-09
+BK1294,Group,Thailand,Premium,Walk-in,Cash,Confirmed,6,124636,8524,2025-12-22,2025-11-29
+BK1295,Corporate,South Korea,Standard,Walk-in,Bank Transfer,Cancelled,8,64294,5249,2025-06-17,2025-05-24
+BK1296,Corporate,Hong Kong,Budget,Website,Bank Transfer,Confirmed,6,15534,1316,2025-02-14,2025-03-07
+BK1297,Family,Singapore,Premium,Referral,GCash,Cancelled,10,106828,1196,2025-04-15,2025-06-12
+BK1298,Group,Singapore,Luxury,Travel Fair,Bank Transfer,Cancelled,3,51132,3170,2025-05-30,2026-01-02
+BK1299,Solo,Thailand,Budget,Facebook,GCash,Cancelled,4,130720,9621,2025-05-26,2026-01-02
+BK1300,Corporate,Australia,Budget,Website,Bank Transfer,Pending,3,51110,355,2025-07-23,2026-03-17
+BK1301,Corporate,Australia,Luxury,Walk-in,Cash,Pending,1,78580,9718,2025-12-28,2026-02-12
+BK1302,Solo,South Korea,Standard,Website,GCash,Cancelled,10,79016,28,2025-10-26,2025-09-16
+BK1303,Corporate,Singapore,Luxury,Website,Credit Card,Confirmed,5,61233,1013,2025-06-16,2025-06-27
+BK1304,Family,Thailand,Budget,Website,Cash,Cancelled,1,144863,9019,2025-07-20,2025-06-02
+BK1305,Group,Hong Kong,Luxury,Website,GCash,Cancelled,1,121311,2024,2025-05-14,2025-04-22
+BK1306,Solo,Singapore,Premium,Facebook,GCash,Confirmed,2,49409,8490,2025-07-30,2025-07-23
+BK1307,Group,Thailand,Luxury,Referral,Credit Card,Cancelled,4,39054,5839,2025-02-17,2025-07-04
+BK1308,Corporate,Thailand,Budget,Travel Fair,GCash,Confirmed,6,44709,5791,2025-05-06,2025-06-30
+BK1309,Corporate,Japan,Luxury,Website,Bank Transfer,Pending,8,124321,754,2025-08-27,2026-02-10
+BK1310,Solo,Hong Kong,Standard,Website,Credit Card,Pending,3,15363,8961,2025-01-07,2025-03-30
+BK1311,Family,Japan,Luxury,Website,Cash,Confirmed,1,25358,3735,2025-09-29,2025-04-04
+BK1312,Couple,South Korea,Standard,Referral,Cash,Pending,3,149312,1238,2025-02-06,2025-07-06
+BK1313,Solo,Japan,Premium,Walk-in,Bank Transfer,Pending,3,60689,1906,2025-07-30,2026-01-22
+BK1314,Couple,Japan,Standard,Walk-in,Cash,Confirmed,5,16936,7399,2025-06-14,2026-03-28
+BK1315,Couple,Singapore,Luxury,Facebook,GCash,Pending,4,127272,7961,2025-05-05,2025-12-19
+BK1316,Family,Australia,Budget,Walk-in,GCash,Cancelled,4,106074,9756,2025-12-03,2026-03-08
+BK1317,Couple,Thailand,Standard,Website,Bank Transfer,Cancelled,9,15882,9410,2025-07-11,2025-07-18
+BK1318,Couple,Hong Kong,Premium,Website,Cash,Confirmed,7,120227,4601,2025-08-06,2025-07-16
+BK1319,Family,Japan,Standard,Website,Cash,Pending,4,140865,9549,2025-08-02,2025-04-26
+BK1320,Couple,Hong Kong,Standard,Facebook,Bank Transfer,Cancelled,3,138745,1460,2025-03-03,2025-06-17
+BK1321,Couple,Australia,Standard,Website,Credit Card,Cancelled,6,43885,7669,2025-11-24,2025-08-08
+BK1322,Couple,Australia,Premium,Walk-in,Cash,Pending,3,149275,1416,2025-06-10,2026-03-07
+BK1323,Solo,Japan,Luxury,Referral,Credit Card,Pending,6,148316,7766,2025-03-07,2026-02-14
+BK1324,Solo,South Korea,Standard,Referral,Cash,Cancelled,9,113322,1428,2025-10-13,2025-02-02
+BK1325,Solo,Japan,Standard,Travel Fair,Cash,Cancelled,6,83619,4378,2025-08-27,2025-05-17
+BK1326,Family,Singapore,Budget,Walk-in,Cash,Confirmed,4,36584,7529,2025-01-20,2026-01-30
+BK1327,Corporate,Thailand,Premium,Website,Cash,Confirmed,5,23521,4474,2025-07-07,2025-04-13
+BK1328,Couple,South Korea,Standard,Referral,GCash,Cancelled,6,48541,3071,2025-03-23,2025-06-06
+BK1329,Couple,Japan,Premium,Walk-in,Credit Card,Confirmed,3,44063,555,2025-12-29,2025-07-20
+BK1330,Family,Hong Kong,Standard,Referral,Credit Card,Cancelled,8,85268,8547,2025-07-21,2025-08-24
+BK1331,Couple,South Korea,Luxury,Website,Cash,Cancelled,4,141218,1563,2025-05-12,2025-12-10
+BK1332,Solo,South Korea,Luxury,Referral,Cash,Confirmed,8,133206,1040,2025-02-06,2026-01-03
+BK1333,Corporate,Japan,Standard,Travel Fair,Credit Card,Confirmed,10,148639,2686,2025-05-12,2025-08-14
+BK1334,Group,South Korea,Luxury,Travel Fair,GCash,Pending,10,147746,2553,2025-03-18,2025-07-08
+BK1335,Couple,Hong Kong,Standard,Referral,Bank Transfer,Pending,3,91411,1779,2025-03-30,2025-06-21
+BK1336,Solo,Australia,Luxury,Walk-in,Bank Transfer,Pending,10,124876,75,2025-09-10,2025-11-02
+BK1337,Group,South Korea,Budget,Walk-in,Credit Card,Cancelled,7,38331,4326,2025-12-10,2025-02-07
+BK1338,Corporate,Australia,Budget,Walk-in,Cash,Confirmed,9,38004,5835,2025-07-13,2026-02-28
+BK1339,Group,Hong Kong,Budget,Referral,Cash,Cancelled,4,134243,5057,2025-06-25,2025-03-26
+BK1340,Solo,Japan,Premium,Walk-in,GCash,Confirmed,8,78217,2349,2025-02-02,2025-05-15
+BK1341,Group,Thailand,Premium,Website,Bank Transfer,Cancelled,3,104044,2773,2025-02-27,2026-01-08
+BK1342,Family,South Korea,Budget,Travel Fair,GCash,Pending,7,24045,2262,2025-07-20,2026-01-04
+BK1343,Group,Thailand,Premium,Website,Bank Transfer,Pending,3,35116,3229,2025-01-28,2025-04-02
+BK1344,Couple,Hong Kong,Luxury,Walk-in,Credit Card,Pending,7,33667,392,2025-02-04,2025-04-28
+BK1345,Couple,South Korea,Standard,Website,Bank Transfer,Cancelled,10,90057,1108,2025-05-05,2025-10-16
+BK1346,Family,Australia,Standard,Walk-in,GCash,Confirmed,10,89205,4362,2025-11-17,2025-07-28
+BK1347,Solo,Singapore,Standard,Referral,GCash,Confirmed,6,42302,5188,2025-02-11,2025-09-30
+BK1348,Couple,Thailand,Budget,Website,GCash,Pending,2,87534,8802,2025-03-26,2025-08-22
+BK1349,Corporate,South Korea,Premium,Referral,Credit Card,Pending,3,28440,5057,2025-07-07,2025-03-03
+BK1350,Couple,Thailand,Luxury,Referral,Bank Transfer,Pending,6,126001,3998,2025-04-21,2025-11-16
+BK1351,Couple,South Korea,Luxury,Facebook,Bank Transfer,Pending,4,61501,8864,2025-09-28,2025-04-21
+BK1352,Solo,Japan,Budget,Walk-in,GCash,Confirmed,6,147341,6566,2025-11-21,2025-02-11
+BK1353,Group,Australia,Luxury,Travel Fair,Bank Transfer,Cancelled,1,22868,3677,2025-04-15,2026-03-24
+BK1354,Couple,Thailand,Luxury,Walk-in,Cash,Cancelled,10,92909,5796,2025-11-16,2025-10-12
+BK1355,Family,Singapore,Luxury,Travel Fair,Cash,Cancelled,1,99523,6363,2025-02-10,2026-02-19
+BK1356,Group,Singapore,Luxury,Walk-in,Cash,Cancelled,3,30734,8123,2025-08-03,2026-02-26
+BK1357,Corporate,Hong Kong,Premium,Referral,Bank Transfer,Pending,8,98600,8222,2025-03-12,2026-02-19
+BK1358,Solo,South Korea,Luxury,Website,Credit Card,Pending,8,23433,7690,2025-02-25,2025-11-14
+BK1359,Corporate,Thailand,Standard,Website,Credit Card,Pending,4,118986,1400,2025-08-24,2025-07-26
+BK1360,Group,Hong Kong,Budget,Facebook,Credit Card,Cancelled,6,78753,4071,2025-10-08,2025-06-06
+BK1361,Group,Thailand,Premium,Travel Fair,Credit Card,Pending,8,128783,8808,2025-04-15,2025-03-19
+BK1362,Group,South Korea,Luxury,Travel Fair,Cash,Pending,7,36751,2786,2025-06-11,2025-08-25
+BK1363,Corporate,Singapore,Premium,Travel Fair,Cash,Confirmed,7,63570,7169,2025-07-10,2025-05-18
+BK1364,Group,Japan,Luxury,Referral,GCash,Confirmed,4,39503,870,2025-01-09,2025-11-02
+BK1365,Corporate,Singapore,Standard,Travel Fair,Bank Transfer,Pending,9,148851,4196,2025-03-01,2026-01-03
+BK1366,Group,Hong Kong,Budget,Website,Bank Transfer,Confirmed,10,101840,9604,2025-11-01,2025-06-03
+BK1367,Family,Australia,Luxury,Referral,Credit Card,Confirmed,6,146827,2739,2025-08-13,2025-06-14
+BK1368,Group,Japan,Luxury,Walk-in,Cash,Pending,3,54263,940,2025-11-03,2025-05-18
+BK1369,Corporate,Hong Kong,Luxury,Travel Fair,Credit Card,Pending,5,123491,340,2025-07-07,2025-12-02
+BK1370,Couple,South Korea,Luxury,Travel Fair,GCash,Pending,5,70087,7422,2025-03-11,2025-12-26
+BK1371,Group,Japan,Budget,Walk-in,Bank Transfer,Pending,5,66482,4133,2025-10-20,2025-03-22
+BK1372,Couple,Hong Kong,Budget,Travel Fair,Bank Transfer,Cancelled,8,137989,659,2025-10-14,2026-01-03
+BK1373,Family,South Korea,Standard,Walk-in,Credit Card,Cancelled,9,55115,9752,2025-06-18,2025-05-06
+BK1374,Solo,Singapore,Budget,Referral,GCash,Pending,9,29249,3457,2025-03-03,2025-10-26
+BK1375,Family,Australia,Luxury,Website,Bank Transfer,Confirmed,6,125361,9848,2025-12-15,2025-02-23
+BK1376,Group,South Korea,Standard,Walk-in,GCash,Pending,6,39600,2975,2025-01-14,2025-03-26
+BK1377,Couple,Thailand,Standard,Facebook,GCash,Pending,9,52706,9241,2025-06-13,2026-02-09
+BK1378,Couple,South Korea,Standard,Walk-in,Credit Card,Confirmed,4,34222,453,2025-09-02,2025-10-12
+BK1379,Corporate,South Korea,Luxury,Travel Fair,Cash,Cancelled,6,114041,9896,2025-12-01,2025-09-23
+BK1380,Couple,Australia,Premium,Referral,Credit Card,Pending,4,119504,8184,2025-01-08,2025-03-31
+BK1381,Corporate,Thailand,Luxury,Referral,Cash,Pending,1,56139,5442,2025-06-03,2025-07-14
+BK1382,Solo,Hong Kong,Budget,Walk-in,GCash,Cancelled,7,129919,818,2025-02-05,2025-10-17
+BK1383,Group,Hong Kong,Budget,Website,Cash,Cancelled,10,56302,4868,2025-02-17,2025-12-11
+BK1384,Corporate,South Korea,Luxury,Facebook,GCash,Confirmed,6,102838,12,2025-03-26,2025-09-04
+BK1385,Solo,Thailand,Luxury,Referral,Bank Transfer,Cancelled,9,93353,7727,2025-01-28,2025-08-02
+BK1386,Couple,Thailand,Standard,Travel Fair,Bank Transfer,Cancelled,7,103992,920,2025-07-15,2025-03-29
+BK1387,Couple,Australia,Luxury,Travel Fair,Bank Transfer,Cancelled,7,66428,4920,2025-07-27,2025-06-25
+BK1388,Solo,Singapore,Standard,Website,Credit Card,Confirmed,2,38777,2418,2025-07-23,2026-03-30
+BK1389,Couple,Hong Kong,Budget,Referral,Credit Card,Cancelled,9,72939,9506,2025-11-03,2025-05-01
+BK1390,Solo,Australia,Standard,Walk-in,GCash,Cancelled,10,101450,6475,2025-04-14,2025-12-08
+BK1391,Corporate,Japan,Luxury,Travel Fair,Bank Transfer,Confirmed,9,38548,2017,2025-08-18,2025-03-17
+BK1392,Corporate,Hong Kong,Budget,Website,Credit Card,Cancelled,6,140549,7957,2025-04-11,2025-10-15
+BK1393,Solo,Australia,Premium,Referral,Bank Transfer,Cancelled,3,46625,9420,2025-01-29,2025-02-21
+BK1394,Corporate,Hong Kong,Standard,Referral,Credit Card,Confirmed,1,39918,4792,2025-05-07,2025-02-21
+BK1395,Corporate,Singapore,Budget,Referral,Cash,Pending,4,129826,6830,2025-12-04,2025-03-24
+BK1396,Corporate,Japan,Standard,Referral,Cash,Confirmed,3,129881,2434,2025-01-10,2026-01-04
+BK1397,Family,Singapore,Budget,Referral,Bank Transfer,Cancelled,1,30577,2868,2025-04-16,2025-07-21
+BK1398,Group,Japan,Budget,Travel Fair,GCash,Cancelled,3,100155,1438,2025-06-16,2025-04-08
+BK1399,Couple,South Korea,Standard,Website,Credit Card,Cancelled,4,126776,3543,2025-09-14,2025-05-24
+BK1400,Family,Australia,Premium,Referral,Credit Card,Confirmed,8,114246,1781,2025-10-22,2025-11-27
+BK1401,Corporate,Japan,Budget,Facebook,Cash,Cancelled,9,109948,6343,2025-10-04,2025-07-10
+BK1402,Solo,Singapore,Budget,Facebook,Cash,Cancelled,3,36341,2263,2025-03-06,2025-10-24
+BK1403,Corporate,Hong Kong,Budget,Website,GCash,Confirmed,6,112554,211,2025-09-28,2025-12-17
+BK1404,Group,Japan,Premium,Walk-in,GCash,Pending,10,122798,8699,2025-07-07,2025-09-20
+BK1405,Corporate,Australia,Premium,Walk-in,GCash,Pending,5,61330,6159,2025-11-13,2025-12-22
+BK1406,Solo,Japan,Luxury,Walk-in,Bank Transfer,Cancelled,6,102759,7027,2025-05-18,2025-04-09
+BK1407,Group,Thailand,Standard,Facebook,Cash,Confirmed,4,101807,331,2025-12-09,2025-02-28
+BK1408,Corporate,Hong Kong,Premium,Walk-in,Bank Transfer,Cancelled,10,48313,6860,2025-04-15,2025-05-27
+BK1409,Group,Australia,Standard,Travel Fair,Cash,Confirmed,6,61900,8044,2025-02-03,2025-03-23
+BK1410,Couple,Australia,Luxury,Referral,Cash,Confirmed,7,93840,8169,2025-04-20,2025-07-31
+BK1411,Couple,South Korea,Standard,Facebook,Credit Card,Pending,9,101072,8742,2025-02-02,2025-10-18
+BK1412,Corporate,Singapore,Premium,Website,Cash,Pending,10,111367,5720,2025-12-20,2025-04-20
+BK1413,Group,South Korea,Standard,Website,Cash,Confirmed,7,64156,9133,2025-08-19,2025-10-31
+BK1414,Solo,Australia,Premium,Referral,Bank Transfer,Cancelled,6,102453,727,2025-11-13,2025-05-19
+BK1415,Corporate,Hong Kong,Standard,Facebook,Cash,Pending,1,40938,4975,2025-09-23,2025-04-15
+BK1416,Couple,Japan,Premium,Walk-in,Bank Transfer,Cancelled,2,74164,3243,2025-07-01,2025-07-25
+BK1417,Couple,Japan,Premium,Walk-in,GCash,Pending,1,75282,648,2025-12-06,2025-08-03
+BK1418,Corporate,Hong Kong,Standard,Travel Fair,Cash,Pending,9,62801,5095,2025-03-06,2025-02-23
+BK1419,Group,Australia,Luxury,Travel Fair,Cash,Cancelled,10,18326,6614,2025-11-29,2025-11-01
+BK1420,Couple,Japan,Budget,Walk-in,Bank Transfer,Pending,10,149731,7135,2025-01-01,2025-06-09
+BK1421,Group,Japan,Luxury,Website,GCash,Pending,9,130819,1009,2025-05-13,2025-11-18
+BK1422,Couple,Japan,Standard,Website,Credit Card,Cancelled,7,19763,1550,2025-03-21,2025-12-17
+BK1423,Couple,Singapore,Luxury,Travel Fair,GCash,Pending,2,62588,8995,2025-09-28,2025-08-05
+BK1424,Family,Singapore,Premium,Referral,Bank Transfer,Pending,6,26221,7492,2025-08-29,2025-03-31
+BK1425,Couple,Thailand,Budget,Walk-in,GCash,Pending,4,28569,3401,2025-01-28,2025-02-01
+BK1426,Solo,South Korea,Standard,Travel Fair,Bank Transfer,Cancelled,1,52860,7447,2025-08-11,2025-06-11
+BK1427,Corporate,Hong Kong,Standard,Travel Fair,Bank Transfer,Confirmed,1,60337,5424,2025-01-23,2025-04-08
+BK1428,Corporate,Hong Kong,Standard,Walk-in,Credit Card,Cancelled,5,86695,4241,2025-04-19,2025-11-20
+BK1429,Group,Hong Kong,Budget,Walk-in,Cash,Confirmed,2,121749,3161,2025-04-17,2025-11-12
+BK1430,Couple,Thailand,Premium,Website,Bank Transfer,Pending,4,58790,4155,2025-05-25,2025-04-30
+BK1431,Solo,Singapore,Standard,Referral,Bank Transfer,Confirmed,1,83580,7478,2025-12-20,2026-03-24
+BK1432,Group,Australia,Luxury,Referral,Credit Card,Cancelled,4,20636,8719,2025-05-19,2025-05-11
+BK1433,Family,Australia,Standard,Walk-in,Bank Transfer,Cancelled,6,92129,9215,2025-10-11,2025-08-08
+BK1434,Group,Thailand,Standard,Facebook,Cash,Pending,10,148964,6617,2025-10-25,2026-02-13
+BK1435,Group,Australia,Standard,Travel Fair,Credit Card,Confirmed,4,36672,5660,2025-04-09,2026-01-12
+BK1436,Couple,Hong Kong,Standard,Travel Fair,Cash,Pending,1,20812,8624,2025-11-13,2026-02-23
+BK1437,Family,South Korea,Premium,Walk-in,Cash,Pending,7,15654,1176,2025-05-03,2025-09-29
+BK1438,Group,Japan,Luxury,Facebook,Credit Card,Cancelled,2,69633,7956,2025-11-16,2025-10-28
+BK1439,Solo,Singapore,Premium,Website,Bank Transfer,Confirmed,9,32143,8592,2025-10-14,2025-09-07
+BK1440,Solo,Singapore,Luxury,Walk-in,Cash,Confirmed,3,70934,2233,2025-03-22,2026-03-24
+BK1441,Corporate,Thailand,Standard,Walk-in,Cash,Confirmed,8,82334,4700,2025-01-10,2026-03-13
+BK1442,Family,Singapore,Budget,Travel Fair,Cash,Confirmed,8,118463,5906,2025-01-08,2025-07-26
+BK1443,Family,Hong Kong,Premium,Walk-in,Cash,Pending,3,140851,7860,2025-07-24,2026-02-22
+BK1444,Corporate,Australia,Budget,Walk-in,Credit Card,Pending,4,44087,7526,2025-11-11,2026-01-07
+BK1445,Group,Hong Kong,Premium,Walk-in,Credit Card,Cancelled,2,23446,5559,2025-07-16,2025-09-21
+BK1446,Family,Thailand,Standard,Travel Fair,GCash,Pending,4,117127,6732,2025-07-17,2025-07-01
+BK1447,Solo,Hong Kong,Premium,Website,GCash,Pending,9,63867,2513,2025-01-30,2025-11-04
+BK1448,Solo,Australia,Standard,Website,Cash,Cancelled,2,75101,7830,2025-01-20,2025-09-17
+BK1449,Couple,South Korea,Premium,Walk-in,Bank Transfer,Cancelled,3,103074,9965,2025-02-17,2025-07-21
+BK1450,Family,Thailand,Standard,Travel Fair,Cash,Cancelled,4,133422,6944,2025-05-10,2025-09-11
+BK1451,Group,South Korea,Standard,Website,Bank Transfer,Pending,5,102892,7910,2025-10-20,2025-09-01
+BK1452,Corporate,Japan,Luxury,Website,Cash,Pending,1,135044,5649,2025-05-12,2025-11-09
+BK1453,Corporate,South Korea,Standard,Website,GCash,Cancelled,7,54148,1096,2025-12-22,2025-03-13
+BK1454,Group,Japan,Luxury,Travel Fair,GCash,Cancelled,10,97928,9120,2025-02-23,2025-06-02
+BK1455,Couple,Japan,Standard,Travel Fair,Bank Transfer,Cancelled,7,66660,1951,2025-10-08,2025-09-15
+BK1456,Corporate,South Korea,Budget,Walk-in,Cash,Pending,9,50450,9746,2025-09-22,2025-11-21
+BK1457,Family,Thailand,Standard,Referral,Bank Transfer,Pending,4,48757,9186,2025-08-03,2025-04-29
+BK1458,Couple,Australia,Budget,Website,GCash,Confirmed,6,93012,7799,2025-10-17,2025-10-25
+BK1459,Family,Hong Kong,Budget,Referral,Cash,Pending,2,121750,8804,2025-02-12,2025-03-01
+BK1460,Solo,Hong Kong,Standard,Travel Fair,Cash,Pending,4,142043,595,2025-03-15,2025-10-05
+BK1461,Couple,Australia,Budget,Travel Fair,Bank Transfer,Pending,2,71116,7875,2025-12-16,2025-12-13
+BK1462,Corporate,Japan,Luxury,Travel Fair,Credit Card,Cancelled,10,47152,9033,2025-10-05,2025-10-02
+BK1463,Couple,Japan,Premium,Referral,Bank Transfer,Pending,5,121379,4439,2025-11-22,2025-04-02
+BK1464,Couple,Thailand,Standard,Travel Fair,GCash,Cancelled,7,35836,5972,2025-08-30,2025-06-27
+BK1465,Couple,Singapore,Budget,Walk-in,GCash,Confirmed,1,84444,858,2025-05-10,2025-07-24
+BK1466,Couple,South Korea,Standard,Travel Fair,GCash,Confirmed,10,108109,5519,2025-12-16,2025-11-05
+BK1467,Family,Japan,Luxury,Facebook,GCash,Cancelled,10,97018,7385,2025-07-13,2025-12-31
+BK1468,Solo,Hong Kong,Standard,Referral,GCash,Cancelled,7,138076,8636,2025-02-01,2026-02-04
+BK1469,Group,Thailand,Standard,Facebook,Credit Card,Cancelled,10,146949,9980,2025-04-16,2026-02-14
+BK1470,Couple,South Korea,Budget,Travel Fair,Cash,Pending,6,98788,4317,2025-07-23,2025-06-22
+BK1471,Corporate,Thailand,Luxury,Walk-in,Bank Transfer,Confirmed,6,111870,3454,2025-01-01,2025-03-16
+BK1472,Couple,South Korea,Premium,Website,Bank Transfer,Cancelled,8,98308,1030,2025-09-02,2025-06-24
+BK1473,Corporate,South Korea,Premium,Travel Fair,GCash,Pending,8,72913,9487,2025-03-13,2026-01-19
+BK1474,Family,Australia,Budget,Walk-in,Bank Transfer,Confirmed,6,17637,7906,2025-11-02,2025-12-30
+BK1475,Corporate,Japan,Standard,Referral,GCash,Pending,3,57025,1447,2025-01-15,2026-03-03
+BK1476,Group,Thailand,Budget,Facebook,Credit Card,Confirmed,5,114508,2850,2025-02-22,2025-03-27
+BK1477,Solo,Thailand,Budget,Facebook,Credit Card,Pending,2,97464,8106,2025-01-08,2025-12-04
+BK1478,Corporate,Australia,Budget,Facebook,Cash,Confirmed,5,43742,7151,2025-11-26,2026-01-24
+BK1479,Corporate,Hong Kong,Standard,Referral,Credit Card,Confirmed,9,26831,9503,2025-02-15,2026-03-30
+BK1480,Solo,Hong Kong,Luxury,Walk-in,Credit Card,Pending,10,128768,6952,2025-11-21,2026-03-24
+BK1481,Group,Japan,Budget,Referral,Cash,Cancelled,1,100092,4055,2025-04-24,2025-07-11
+BK1482,Couple,Japan,Standard,Facebook,Bank Transfer,Confirmed,10,105879,5402,2025-05-27,2025-11-12
+BK1483,Corporate,Singapore,Luxury,Travel Fair,GCash,Cancelled,5,103370,9281,2025-06-15,2025-12-22
+BK1484,Solo,Australia,Budget,Website,GCash,Pending,6,141537,1672,2025-05-19,2025-08-17
+BK1485,Family,Hong Kong,Premium,Referral,Bank Transfer,Cancelled,7,119824,4532,2025-04-27,2025-07-09
+BK1486,Solo,South Korea,Luxury,Referral,Cash,Cancelled,9,103741,4924,2025-10-26,2025-04-21
+BK1487,Family,Thailand,Budget,Walk-in,Bank Transfer,Cancelled,6,33830,6085,2025-10-03,2025-03-03
+BK1488,Group,Japan,Luxury,Walk-in,Credit Card,Cancelled,5,70044,7734,2025-10-04,2025-05-23
+BK1489,Couple,Thailand,Luxury,Referral,Cash,Cancelled,7,88948,4864,2025-12-04,2025-03-18
+BK1490,Solo,Thailand,Luxury,Facebook,Cash,Confirmed,1,84202,9316,2025-11-09,2026-01-19
+BK1491,Corporate,Singapore,Luxury,Website,Cash,Confirmed,5,52045,1221,2025-06-27,2025-08-24
+BK1492,Group,Hong Kong,Luxury,Walk-in,GCash,Confirmed,2,122509,2860,2025-11-26,2025-03-24
+BK1493,Solo,Japan,Luxury,Facebook,Bank Transfer,Pending,4,30198,8428,2025-12-20,2025-06-18
+BK1494,Corporate,Thailand,Budget,Travel Fair,Cash,Cancelled,7,84521,9336,2025-06-03,2025-04-15
+BK1495,Solo,Japan,Premium,Walk-in,Cash,Confirmed,5,121471,3253,2025-07-20,2025-03-13
+BK1496,Family,South Korea,Standard,Facebook,Cash,Pending,6,44475,3782,2025-04-25,2025-04-18
+BK1497,Solo,Singapore,Luxury,Facebook,Bank Transfer,Confirmed,2,34403,6957,2025-06-08,2026-02-22
+BK1498,Solo,South Korea,Standard,Website,GCash,Confirmed,3,18681,766,2025-02-11,2025-08-06
+BK1499,Solo,Japan,Budget,Website,Credit Card,Cancelled,7,106555,2681,2025-09-04,2026-02-05
+BK1500,Group,Japan,Luxury,Travel Fair,GCash,Pending,2,133884,7710,2025-03-09,2025-03-24
+BK1501,Solo,Hong Kong,Premium,Facebook,Cash,Cancelled,6,108122,7482,2025-11-22,2026-03-25
+BK1502,Corporate,Thailand,Standard,Facebook,GCash,Cancelled,5,130260,5086,2025-11-30,2026-03-19
+BK1503,Family,Thailand,Luxury,Website,GCash,Confirmed,10,120386,7964,2025-07-15,2025-04-28
+BK1504,Family,South Korea,Budget,Walk-in,Credit Card,Cancelled,1,108246,2665,2025-03-31,2025-05-20
+BK1505,Solo,Singapore,Premium,Walk-in,Bank Transfer,Pending,10,110864,9951,2025-04-21,2026-03-04
+BK1506,Group,Australia,Standard,Referral,Bank Transfer,Cancelled,4,23417,3513,2025-12-25,2025-09-13
+BK1507,Group,Thailand,Standard,Website,GCash,Cancelled,2,133888,495,2025-05-25,2025-10-06
+BK1508,Corporate,Hong Kong,Luxury,Referral,GCash,Cancelled,4,89499,5822,2025-10-02,2025-04-10
+BK1509,Solo,South Korea,Premium,Website,Bank Transfer,Confirmed,1,145908,2072,2025-06-28,2025-05-31
+BK1510,Family,South Korea,Premium,Travel Fair,Bank Transfer,Pending,2,42675,7795,2025-08-29,2025-04-08
+BK1511,Group,Australia,Premium,Facebook,Credit Card,Confirmed,8,26332,8529,2025-11-22,2025-04-02
+BK1512,Solo,Hong Kong,Premium,Travel Fair,Cash,Confirmed,6,34177,3949,2025-11-15,2025-12-24
+BK1513,Group,Singapore,Budget,Website,GCash,Confirmed,2,145560,6033,2025-11-27,2026-03-15
+BK1514,Group,Hong Kong,Premium,Facebook,Bank Transfer,Confirmed,6,72104,8328,2025-06-02,2025-08-10
+BK1515,Family,Singapore,Standard,Walk-in,GCash,Confirmed,10,99335,2555,2025-04-14,2025-08-08
+BK1516,Couple,Hong Kong,Standard,Walk-in,GCash,Pending,9,129938,6370,2025-03-16,2025-07-01
+BK1517,Corporate,Hong Kong,Budget,Referral,Bank Transfer,Cancelled,7,95730,4415,2025-05-08,2025-11-13
+BK1518,Corporate,Japan,Standard,Website,Credit Card,Confirmed,9,43333,5959,2025-07-18,2026-03-09
+BK1519,Family,South Korea,Standard,Website,GCash,Confirmed,5,36673,9107,2025-06-03,2025-05-07
+BK1520,Group,Hong Kong,Premium,Walk-in,Credit Card,Pending,7,129421,5993,2025-02-25,2025-12-09
+BK1521,Solo,Australia,Standard,Travel Fair,Bank Transfer,Pending,7,55870,5021,2025-10-05,2025-12-06
+BK1522,Group,Hong Kong,Budget,Facebook,Cash,Cancelled,3,142536,2907,2025-12-11,2025-10-21
+BK1523,Family,Thailand,Premium,Travel Fair,Cash,Pending,7,86101,2914,2025-01-19,2025-05-08
+BK1524,Corporate,South Korea,Luxury,Travel Fair,GCash,Cancelled,1,37821,3870,2025-06-08,2025-05-24
+BK1525,Group,Thailand,Premium,Walk-in,Bank Transfer,Confirmed,9,40494,9190,2025-01-26,2025-06-05
+BK1526,Corporate,South Korea,Budget,Walk-in,Credit Card,Confirmed,10,114477,5085,2025-06-18,2025-06-12
+BK1527,Solo,Thailand,Premium,Walk-in,GCash,Cancelled,6,141083,6546,2025-01-23,2026-03-25
+BK1528,Corporate,Hong Kong,Premium,Referral,Bank Transfer,Pending,5,127698,395,2025-02-16,2026-03-24
+BK1529,Corporate,Hong Kong,Budget,Travel Fair,Bank Transfer,Cancelled,7,126560,938,2025-01-13,2025-06-01
+BK1530,Couple,Japan,Premium,Website,Credit Card,Pending,5,146907,9828,2025-08-05,2025-08-16
+BK1531,Couple,Australia,Budget,Facebook,GCash,Confirmed,10,33646,2510,2025-11-18,2025-11-21
+BK1532,Couple,Thailand,Budget,Referral,Bank Transfer,Pending,5,138777,4636,2025-07-13,2025-06-02
+BK1533,Corporate,Singapore,Luxury,Website,Bank Transfer,Cancelled,10,92360,1649,2025-05-24,2025-11-09
+BK1534,Family,Japan,Standard,Travel Fair,Bank Transfer,Cancelled,7,52335,3690,2025-03-14,2026-02-20
+BK1535,Corporate,Thailand,Standard,Walk-in,Credit Card,Confirmed,10,84351,3435,2025-06-05,2025-10-18
+BK1536,Family,Thailand,Premium,Travel Fair,GCash,Pending,7,129934,3201,2025-03-18,2025-03-11
+BK1537,Family,Japan,Premium,Facebook,GCash,Pending,3,148501,4179,2025-06-18,2025-03-26
+BK1538,Couple,Hong Kong,Luxury,Referral,GCash,Pending,3,56950,8405,2025-10-14,2025-07-11
+BK1539,Group,Thailand,Luxury,Referral,GCash,Confirmed,10,75654,3237,2025-03-26,2025-11-16
+BK1540,Solo,Hong Kong,Luxury,Facebook,Cash,Pending,3,122422,3862,2025-07-01,2025-08-19
+BK1541,Couple,Japan,Budget,Website,Cash,Cancelled,6,124934,58,2025-11-11,2025-11-03
+BK1542,Couple,Hong Kong,Luxury,Website,GCash,Pending,6,134975,4938,2025-10-24,2025-02-16
+BK1543,Group,South Korea,Luxury,Referral,Credit Card,Confirmed,3,106186,2971,2025-04-22,2026-03-12
+BK1544,Solo,Singapore,Premium,Referral,Cash,Pending,3,119234,9719,2025-08-18,2025-07-23
+BK1545,Corporate,Thailand,Luxury,Walk-in,Bank Transfer,Pending,8,117326,8314,2025-04-06,2025-10-06
+BK1546,Corporate,Australia,Budget,Website,Cash,Cancelled,8,92527,9628,2025-06-17,2026-02-18
+BK1547,Couple,Singapore,Budget,Facebook,Bank Transfer,Pending,7,101704,9354,2025-06-05,2025-09-06
+BK1548,Solo,Hong Kong,Premium,Website,GCash,Cancelled,10,111952,3345,2025-04-15,2025-04-28
+BK1549,Couple,Thailand,Luxury,Walk-in,Cash,Cancelled,4,75782,2486,2025-07-12,2025-04-23
+BK1550,Family,Hong Kong,Luxury,Referral,Credit Card,Confirmed,4,86116,561,2025-11-26,2025-04-03
+BK1551,Couple,South Korea,Budget,Referral,Cash,Cancelled,3,104626,3981,2025-05-12,2025-11-14
+BK1552,Couple,Japan,Luxury,Walk-in,Cash,Cancelled,5,61015,6261,2025-12-21,2025-03-14
+BK1553,Corporate,Thailand,Luxury,Facebook,Cash,Confirmed,3,117877,1737,2025-05-18,2025-02-12
+BK1554,Corporate,South Korea,Luxury,Referral,GCash,Cancelled,8,30339,9096,2025-11-27,2025-12-18
+BK1555,Corporate,South Korea,Standard,Travel Fair,Credit Card,Confirmed,7,149563,3554,2025-09-27,2025-09-22
+BK1556,Family,Thailand,Premium,Referral,Cash,Pending,3,146778,9918,2025-02-07,2025-12-26
+BK1557,Corporate,Hong Kong,Standard,Travel Fair,Credit Card,Confirmed,9,112493,9126,2025-02-14,2025-06-11
+BK1558,Solo,Australia,Premium,Walk-in,GCash,Cancelled,5,144526,7095,2025-06-12,2025-05-26
+BK1559,Group,South Korea,Budget,Walk-in,Bank Transfer,Confirmed,9,136648,8266,2025-11-27,2025-09-06
+BK1560,Solo,Singapore,Luxury,Referral,Cash,Cancelled,7,40163,294,2025-09-10,2025-06-17
+BK1561,Solo,South Korea,Premium,Website,Credit Card,Pending,7,102508,8212,2025-06-18,2025-05-17
+BK1562,Corporate,Australia,Standard,Travel Fair,Credit Card,Confirmed,6,54619,9230,2025-10-12,2025-07-29
+BK1563,Group,Hong Kong,Luxury,Facebook,GCash,Pending,2,27126,5330,2025-10-01,2025-02-16
+BK1564,Group,Hong Kong,Budget,Referral,Cash,Cancelled,9,79926,4655,2025-01-20,2025-09-30
+BK1565,Group,Singapore,Premium,Facebook,Bank Transfer,Cancelled,6,55633,1109,2025-08-27,2025-12-31
+BK1566,Family,South Korea,Premium,Referral,Credit Card,Pending,8,18317,3771,2025-09-27,2026-02-16
+BK1567,Corporate,Hong Kong,Premium,Website,Cash,Confirmed,1,59980,8563,2025-11-06,2026-02-22
+BK1568,Group,Australia,Luxury,Website,Bank Transfer,Confirmed,5,59115,6123,2025-01-31,2025-09-14
+BK1569,Family,Thailand,Standard,Website,Credit Card,Cancelled,1,58158,7647,2025-11-10,2025-09-30
+BK1570,Couple,Japan,Standard,Website,Credit Card,Pending,10,120364,1174,2025-04-14,2026-03-15
+BK1571,Couple,Japan,Premium,Walk-in,Bank Transfer,Pending,8,30504,1164,2025-06-19,2025-06-21
+BK1572,Family,Japan,Budget,Walk-in,Bank Transfer,Confirmed,8,52196,9284,2025-07-05,2026-02-21
+BK1573,Family,South Korea,Budget,Travel Fair,GCash,Confirmed,1,80938,9475,2025-05-08,2025-08-18
+BK1574,Corporate,Singapore,Standard,Facebook,Cash,Confirmed,9,72388,9037,2025-07-29,2025-05-23
+BK1575,Corporate,Hong Kong,Budget,Referral,Cash,Pending,2,70501,8712,2025-10-08,2025-06-07
+BK1576,Couple,Thailand,Standard,Referral,GCash,Confirmed,9,42043,4466,2025-09-10,2025-02-21
+BK1577,Group,Australia,Premium,Walk-in,Credit Card,Confirmed,1,48635,5538,2025-01-19,2025-06-27
+BK1578,Couple,Thailand,Standard,Referral,Bank Transfer,Cancelled,10,95691,7111,2025-07-19,2025-04-30
+BK1579,Group,Australia,Standard,Walk-in,Bank Transfer,Confirmed,9,48132,8434,2025-08-08,2025-11-30
+BK1580,Group,South Korea,Premium,Travel Fair,Bank Transfer,Confirmed,4,30366,2800,2025-05-16,2026-03-13
+BK1581,Corporate,Japan,Budget,Facebook,Credit Card,Pending,9,108944,4607,2025-08-11,2025-08-22
+BK1582,Solo,South Korea,Standard,Travel Fair,Bank Transfer,Pending,7,130267,7262,2025-01-03,2026-03-24
+BK1583,Solo,Singapore,Standard,Website,Bank Transfer,Cancelled,6,54236,1541,2025-08-24,2026-03-23
+BK1584,Family,Singapore,Premium,Website,GCash,Confirmed,5,19150,2765,2025-12-08,2025-04-26
+BK1585,Corporate,Australia,Budget,Website,Credit Card,Cancelled,9,126369,4491,2025-08-16,2025-07-17
+BK1586,Group,Hong Kong,Standard,Travel Fair,Cash,Pending,2,34423,3083,2025-05-22,2026-02-19
+BK1587,Solo,Hong Kong,Premium,Referral,GCash,Cancelled,2,19137,5356,2025-01-09,2025-04-13
+BK1588,Group,Australia,Standard,Facebook,GCash,Pending,9,44992,1857,2025-07-09,2025-11-25
+BK1589,Solo,Singapore,Luxury,Website,Cash,Cancelled,3,125540,769,2025-12-16,2025-02-09
+BK1590,Solo,Singapore,Premium,Website,GCash,Cancelled,8,130140,1422,2025-06-14,2025-11-08
+BK1591,Solo,Singapore,Budget,Website,Credit Card,Confirmed,9,136225,8598,2025-05-19,2025-10-16
+BK1592,Corporate,South Korea,Budget,Facebook,Bank Transfer,Cancelled,8,81917,2972,2025-10-03,2025-11-02
+BK1593,Couple,Singapore,Budget,Website,Credit Card,Confirmed,4,88690,1872,2025-10-18,2025-09-26
+BK1594,Group,Thailand,Budget,Facebook,Cash,Confirmed,1,49235,5599,2025-02-22,2025-02-20
+BK1595,Corporate,Japan,Standard,Website,Cash,Confirmed,4,34122,2269,2025-06-24,2025-09-21
+BK1596,Corporate,Singapore,Standard,Travel Fair,GCash,Confirmed,9,38956,5275,2025-04-20,2025-09-09
+BK1597,Corporate,Australia,Budget,Travel Fair,Credit Card,Cancelled,2,78879,4749,2025-07-22,2025-12-23
+BK1598,Corporate,Japan,Budget,Facebook,Credit Card,Pending,3,73560,6571,2025-05-16,2025-02-17
+BK1599,Corporate,South Korea,Budget,Travel Fair,Cash,Pending,10,125310,9373,2025-01-04,2026-02-15
+BK1600,Family,Australia,Standard,Facebook,Credit Card,Pending,8,16168,5072,2025-06-04,2025-04-30
+BK1601,Group,Japan,Budget,Travel Fair,Cash,Cancelled,6,60124,9631,2025-06-21,2025-08-15
+BK1602,Corporate,Australia,Budget,Travel Fair,Credit Card,Confirmed,8,67797,5463,2025-12-24,2026-01-16
+BK1603,Group,South Korea,Luxury,Facebook,Credit Card,Pending,7,50294,7450,2025-02-16,2025-04-25
+BK1604,Family,Thailand,Luxury,Referral,Credit Card,Cancelled,5,18516,8420,2025-04-04,2026-02-22
+BK1605,Family,South Korea,Budget,Travel Fair,Cash,Confirmed,9,45373,3959,2025-02-17,2025-04-28
+BK1606,Group,South Korea,Premium,Website,GCash,Pending,4,137026,1313,2025-08-28,2025-12-04
+BK1607,Solo,Australia,Budget,Referral,Credit Card,Confirmed,6,45270,7847,2025-12-13,2026-01-04
+BK1608,Couple,Hong Kong,Luxury,Facebook,Cash,Pending,2,80184,1070,2025-08-01,2025-07-04
+BK1609,Solo,Singapore,Premium,Referral,Cash,Pending,2,52879,9166,2025-12-06,2025-09-16
+BK1610,Solo,Singapore,Premium,Walk-in,Credit Card,Pending,2,64597,9930,2025-11-20,2025-10-22
+BK1611,Solo,Thailand,Budget,Walk-in,Credit Card,Confirmed,10,18626,3285,2025-05-19,2025-09-11
+BK1612,Corporate,Thailand,Luxury,Travel Fair,GCash,Cancelled,7,100936,8949,2025-07-24,2026-03-28
+BK1613,Family,Singapore,Luxury,Travel Fair,Cash,Confirmed,2,96515,3095,2025-03-14,2025-06-01
+BK1614,Solo,Hong Kong,Premium,Website,Cash,Pending,2,70390,320,2025-01-04,2026-03-18
+BK1615,Family,Singapore,Budget,Referral,Bank Transfer,Confirmed,9,69144,2321,2025-03-17,2025-07-23
+BK1616,Group,Hong Kong,Standard,Walk-in,Cash,Cancelled,7,19025,555,2025-11-25,2025-02-04
+BK1617,Couple,Thailand,Standard,Travel Fair,GCash,Confirmed,3,94380,4939,2025-03-18,2026-01-08
+BK1618,Group,Japan,Luxury,Referral,Bank Transfer,Cancelled,3,133910,5432,2025-10-31,2025-06-08
+BK1619,Group,Australia,Standard,Travel Fair,Bank Transfer,Cancelled,7,111055,1386,2025-09-13,2025-05-21
+BK1620,Corporate,Thailand,Luxury,Travel Fair,Bank Transfer,Confirmed,5,141189,4763,2025-04-12,2026-01-21
+BK1621,Couple,Thailand,Luxury,Walk-in,Credit Card,Pending,10,149515,6854,2025-04-16,2025-03-09
+BK1622,Group,South Korea,Luxury,Walk-in,Credit Card,Cancelled,6,36395,7637,2025-11-29,2025-04-12
+BK1623,Group,South Korea,Standard,Travel Fair,Cash,Confirmed,8,25725,4841,2025-02-08,2025-11-16
+BK1624,Couple,South Korea,Luxury,Facebook,Bank Transfer,Cancelled,9,48461,3867,2025-11-10,2025-03-03
+BK1625,Couple,Australia,Premium,Travel Fair,GCash,Pending,1,56115,3793,2025-10-02,2026-02-16
+BK1626,Group,South Korea,Budget,Travel Fair,Credit Card,Confirmed,3,125084,7373,2025-03-29,2025-10-26
+BK1627,Couple,Hong Kong,Budget,Website,GCash,Confirmed,7,98732,2513,2025-07-30,2025-02-11
+BK1628,Group,Singapore,Luxury,Website,GCash,Confirmed,6,94557,3803,2025-03-18,2026-01-10
+BK1629,Group,Japan,Budget,Website,Credit Card,Pending,7,86260,2327,2025-03-18,2025-12-25
+BK1630,Corporate,Thailand,Standard,Facebook,Credit Card,Cancelled,8,16407,8809,2025-01-28,2025-03-04
+BK1631,Solo,Hong Kong,Standard,Facebook,Credit Card,Confirmed,6,88568,2165,2025-09-02,2025-03-29
+BK1632,Group,Japan,Budget,Travel Fair,Credit Card,Cancelled,3,73560,3308,2025-03-07,2025-07-16
+BK1633,Family,Hong Kong,Standard,Website,Bank Transfer,Cancelled,2,106288,6452,2025-09-23,2025-08-07
+BK1634,Solo,Hong Kong,Budget,Facebook,Bank Transfer,Pending,7,134020,8067,2025-07-24,2026-01-08
+BK1635,Solo,Thailand,Budget,Walk-in,Bank Transfer,Confirmed,1,114301,7642,2025-02-27,2025-02-19
+BK1636,Solo,Singapore,Budget,Travel Fair,Bank Transfer,Cancelled,3,29390,6404,2025-07-20,2025-05-27
+BK1637,Corporate,South Korea,Luxury,Referral,Cash,Confirmed,4,42307,992,2025-08-13,2025-08-03
+BK1638,Group,Australia,Budget,Travel Fair,Bank Transfer,Confirmed,1,39502,5424,2025-05-22,2025-10-28
+BK1639,Corporate,Singapore,Luxury,Referral,Credit Card,Pending,5,37486,9569,2025-03-25,2025-03-05
+BK1640,Group,Australia,Budget,Website,GCash,Confirmed,10,126813,4381,2025-05-23,2025-02-10
+BK1641,Corporate,Thailand,Budget,Referral,Bank Transfer,Confirmed,3,118920,3174,2025-12-18,2025-04-21
+BK1642,Corporate,Thailand,Budget,Website,Cash,Cancelled,2,97768,4782,2025-02-02,2025-08-11
+BK1643,Family,Thailand,Standard,Walk-in,Credit Card,Pending,3,77785,9497,2025-06-01,2025-12-17
+BK1644,Corporate,Japan,Luxury,Referral,GCash,Confirmed,8,91050,5560,2025-06-07,2025-08-09
+BK1645,Couple,Australia,Luxury,Travel Fair,GCash,Cancelled,6,37738,7460,2025-05-21,2025-04-09
+BK1646,Family,Singapore,Budget,Website,Bank Transfer,Pending,7,89231,3078,2025-09-08,2026-01-14
+BK1647,Corporate,Singapore,Budget,Travel Fair,GCash,Pending,6,88606,2983,2025-10-30,2025-06-05
+BK1648,Solo,Hong Kong,Standard,Facebook,Bank Transfer,Cancelled,6,56662,7259,2025-04-22,2026-01-02
+BK1649,Couple,Hong Kong,Standard,Website,Bank Transfer,Cancelled,3,133313,6054,2025-05-24,2025-03-31
+BK1650,Couple,Hong Kong,Standard,Referral,Credit Card,Cancelled,8,30123,2523,2025-07-28,2025-05-08
+BK1651,Couple,Thailand,Luxury,Website,Credit Card,Cancelled,7,26182,9677,2025-08-12,2025-11-02
+BK1652,Family,Singapore,Luxury,Travel Fair,Cash,Cancelled,7,105369,4581,2025-02-12,2025-06-29
+BK1653,Corporate,Australia,Luxury,Walk-in,Credit Card,Confirmed,6,41128,5609,2025-09-21,2025-11-05
+BK1654,Corporate,Thailand,Budget,Website,Credit Card,Confirmed,5,46556,2001,2025-09-01,2025-10-23
+BK1655,Solo,Japan,Luxury,Referral,Bank Transfer,Pending,10,66962,1387,2025-01-03,2025-02-09
+BK1656,Solo,Hong Kong,Premium,Facebook,Credit Card,Confirmed,8,105054,6552,2025-05-05,2025-11-10
+BK1657,Couple,Thailand,Premium,Walk-in,Bank Transfer,Confirmed,5,39099,1030,2025-09-25,2025-10-31
+BK1658,Solo,Thailand,Standard,Facebook,Bank Transfer,Confirmed,9,68144,9957,2025-03-25,2025-11-28
+BK1659,Family,Japan,Luxury,Website,Credit Card,Cancelled,9,22837,1220,2025-01-16,2025-02-08
+BK1660,Corporate,South Korea,Premium,Travel Fair,Cash,Pending,1,140212,6035,2025-11-30,2025-08-27
+BK1661,Couple,Singapore,Standard,Travel Fair,Cash,Pending,6,131680,9810,2025-02-28,2026-03-09
+BK1662,Solo,Australia,Luxury,Referral,GCash,Pending,7,121802,9455,2025-06-26,2025-06-05
+BK1663,Family,South Korea,Budget,Travel Fair,GCash,Pending,3,117413,6523,2025-03-04,2025-06-03
+BK1664,Family,Hong Kong,Premium,Walk-in,Credit Card,Confirmed,7,66012,8074,2025-02-18,2025-03-05
+BK1665,Solo,Thailand,Budget,Travel Fair,Cash,Confirmed,7,145193,9063,2025-11-03,2025-02-01
+BK1666,Corporate,Japan,Luxury,Referral,Bank Transfer,Cancelled,2,73123,834,2025-09-03,2025-08-23
+BK1667,Solo,Japan,Premium,Website,GCash,Pending,7,126825,9110,2025-10-16,2025-02-06
+BK1668,Couple,Singapore,Luxury,Website,Bank Transfer,Confirmed,1,23720,1724,2025-10-13,2025-11-24
+BK1669,Solo,South Korea,Budget,Travel Fair,GCash,Confirmed,5,73655,6598,2025-11-28,2025-02-05
+BK1670,Family,Singapore,Premium,Facebook,Credit Card,Cancelled,9,108448,2413,2025-01-15,2025-04-21
+BK1671,Solo,Thailand,Budget,Website,Cash,Cancelled,7,135507,9505,2025-12-04,2025-11-01
+BK1672,Corporate,Singapore,Luxury,Travel Fair,GCash,Cancelled,7,49812,5993,2025-09-12,2025-07-27
+BK1673,Group,Australia,Luxury,Referral,Cash,Confirmed,2,64570,4498,2025-04-02,2026-01-04
+BK1674,Solo,Japan,Budget,Travel Fair,Bank Transfer,Confirmed,8,65901,2105,2025-10-06,2025-12-18
+BK1675,Corporate,Japan,Premium,Website,Credit Card,Cancelled,3,75186,2568,2025-07-25,2026-01-05
+BK1676,Corporate,Hong Kong,Budget,Referral,Cash,Pending,8,137066,9330,2025-04-04,2025-06-16
+BK1677,Family,Hong Kong,Luxury,Travel Fair,Credit Card,Cancelled,3,143364,209,2025-08-13,2026-02-22
+BK1678,Corporate,Thailand,Budget,Walk-in,Cash,Cancelled,10,51160,9256,2025-10-28,2025-02-25
+BK1679,Corporate,Australia,Luxury,Referral,Bank Transfer,Cancelled,7,34156,4911,2025-11-14,2025-12-22
+BK1680,Corporate,South Korea,Budget,Walk-in,Bank Transfer,Cancelled,2,91208,2220,2025-07-18,2025-08-02
+BK1681,Corporate,Singapore,Premium,Facebook,Credit Card,Confirmed,4,110377,233,2025-09-28,2025-07-18
+BK1682,Couple,Thailand,Premium,Referral,Bank Transfer,Pending,6,57863,792,2025-08-22,2026-01-04
+BK1683,Couple,Hong Kong,Budget,Walk-in,GCash,Cancelled,9,80439,3110,2025-02-15,2025-07-28
+BK1684,Family,Singapore,Budget,Website,Cash,Pending,5,136361,2166,2025-03-05,2026-02-08
+BK1685,Solo,Hong Kong,Premium,Website,Bank Transfer,Pending,9,111176,8526,2025-08-18,2025-05-06
+BK1686,Corporate,Singapore,Luxury,Facebook,GCash,Pending,5,44777,9551,2025-09-06,2025-03-05
+BK1687,Solo,South Korea,Premium,Referral,Credit Card,Cancelled,10,102201,5193,2025-09-03,2025-05-22
+BK1688,Solo,Thailand,Luxury,Referral,GCash,Confirmed,8,30867,1214,2025-03-16,2025-06-26
+BK1689,Family,Singapore,Budget,Referral,Credit Card,Cancelled,1,77501,4419,2025-06-06,2026-02-16
+BK1690,Corporate,Australia,Budget,Facebook,Credit Card,Pending,7,54422,7314,2025-08-11,2025-09-19
+BK1691,Corporate,Japan,Luxury,Referral,Cash,Pending,4,136544,8475,2025-07-09,2025-10-30
+BK1692,Group,Australia,Budget,Website,Cash,Confirmed,5,50362,212,2025-02-21,2026-01-02
+BK1693,Solo,Australia,Luxury,Walk-in,GCash,Cancelled,6,66588,1658,2025-03-29,2025-03-10
+BK1694,Solo,Japan,Standard,Website,Cash,Pending,5,141683,5024,2025-11-09,2025-06-15
+BK1695,Couple,Australia,Premium,Website,Cash,Confirmed,1,51307,9609,2025-12-05,2025-12-31
+BK1696,Group,Singapore,Standard,Walk-in,Cash,Pending,9,95280,5917,2025-03-07,2025-09-23
+BK1697,Couple,Singapore,Luxury,Website,GCash,Confirmed,2,71523,5141,2025-05-30,2025-12-16
+BK1698,Couple,Singapore,Premium,Facebook,Bank Transfer,Confirmed,9,122669,1794,2025-01-20,2026-02-03
+BK1699,Couple,Japan,Luxury,Walk-in,Cash,Cancelled,10,118215,5988,2025-02-02,2026-01-11
+BK1700,Family,Australia,Premium,Website,Cash,Pending,2,113707,8296,2025-11-24,2025-07-10
+BK1701,Family,Japan,Premium,Travel Fair,GCash,Cancelled,9,107837,5578,2025-10-08,2025-03-10
+BK1702,Couple,Singapore,Premium,Website,Bank Transfer,Pending,6,133070,5551,2025-02-15,2025-06-30
+BK1703,Group,Australia,Premium,Facebook,Cash,Cancelled,9,94872,3845,2025-03-14,2026-03-07
+BK1704,Solo,Australia,Luxury,Referral,Credit Card,Pending,6,102736,6906,2025-12-20,2025-12-05
+BK1705,Group,Hong Kong,Premium,Website,GCash,Cancelled,6,20470,378,2025-11-09,2025-03-01
+BK1706,Corporate,Hong Kong,Premium,Referral,Cash,Confirmed,2,107969,3293,2025-12-09,2025-06-24
+BK1707,Family,South Korea,Standard,Travel Fair,Cash,Pending,8,106493,3329,2025-05-13,2025-04-17
+BK1708,Solo,Thailand,Budget,Website,Credit Card,Pending,3,21523,4808,2025-02-24,2025-06-25
+BK1709,Solo,Hong Kong,Budget,Walk-in,Credit Card,Confirmed,7,46169,7937,2025-03-02,2025-09-17
+BK1710,Corporate,Japan,Standard,Referral,GCash,Cancelled,5,60641,224,2025-12-11,2025-04-05
+BK1711,Corporate,Hong Kong,Standard,Travel Fair,GCash,Pending,3,44661,737,2025-01-08,2026-01-13
+BK1712,Couple,South Korea,Luxury,Walk-in,Credit Card,Pending,1,29457,235,2025-09-29,2026-01-11
+BK1713,Family,Australia,Luxury,Walk-in,GCash,Cancelled,8,82600,711,2025-09-03,2025-10-27
+BK1714,Family,South Korea,Luxury,Walk-in,Credit Card,Confirmed,3,118619,5988,2025-06-25,2025-12-25
+BK1715,Group,Australia,Standard,Walk-in,Cash,Cancelled,2,91102,1888,2025-04-26,2025-08-03
+BK1716,Couple,Australia,Standard,Website,Credit Card,Cancelled,1,48085,7173,2025-11-13,2025-10-19
+BK1717,Couple,Thailand,Premium,Website,Credit Card,Cancelled,4,112064,1259,2025-09-28,2025-10-26
+BK1718,Couple,Hong Kong,Luxury,Website,Bank Transfer,Pending,8,120723,5246,2025-07-12,2025-07-19
+BK1719,Couple,Japan,Luxury,Travel Fair,Credit Card,Confirmed,3,148114,7271,2025-05-30,2025-10-17
+BK1720,Family,Japan,Luxury,Travel Fair,Credit Card,Confirmed,1,85134,748,2025-05-11,2025-09-15
+BK1721,Family,Singapore,Budget,Travel Fair,Bank Transfer,Cancelled,4,57982,3551,2025-04-12,2025-03-05
+BK1722,Couple,Australia,Premium,Facebook,GCash,Pending,9,80185,6400,2025-11-06,2026-02-12
+BK1723,Group,Japan,Luxury,Travel Fair,Bank Transfer,Cancelled,1,48477,6643,2025-09-27,2025-09-02
+BK1724,Solo,Thailand,Luxury,Website,Cash,Pending,2,129161,8701,2025-10-19,2025-03-22
+BK1725,Solo,Australia,Luxury,Website,Bank Transfer,Pending,9,67709,1823,2025-07-29,2026-02-28
+BK1726,Group,Thailand,Budget,Facebook,Cash,Pending,2,93137,6852,2025-12-27,2025-08-29
+BK1727,Couple,Japan,Budget,Facebook,GCash,Pending,3,51018,7777,2025-12-04,2025-03-01
+BK1728,Family,Japan,Standard,Travel Fair,Bank Transfer,Confirmed,7,50371,4232,2025-03-08,2025-03-11
+BK1729,Solo,Singapore,Premium,Referral,Bank Transfer,Pending,3,98021,6519,2025-01-10,2026-01-13
+BK1730,Corporate,Japan,Standard,Facebook,GCash,Pending,9,22857,1777,2025-02-18,2025-05-11
+BK1731,Corporate,Australia,Premium,Walk-in,Cash,Cancelled,6,23177,1222,2025-04-21,2025-07-23
+BK1732,Group,Australia,Budget,Website,Bank Transfer,Cancelled,3,103578,7630,2025-11-17,2025-02-17
+BK1733,Couple,Australia,Luxury,Walk-in,Cash,Confirmed,9,104941,1777,2025-08-07,2025-03-28
+BK1734,Solo,Singapore,Standard,Website,Bank Transfer,Cancelled,1,26826,9496,2025-02-26,2025-09-14
+BK1735,Couple,Singapore,Luxury,Website,Credit Card,Pending,10,97428,7490,2025-10-10,2025-03-18
+BK1736,Solo,Japan,Standard,Facebook,Bank Transfer,Cancelled,3,141044,4859,2025-04-23,2025-04-08
+BK1737,Group,South Korea,Budget,Facebook,GCash,Confirmed,1,90020,8893,2025-05-13,2025-08-16
+BK1738,Group,South Korea,Budget,Walk-in,GCash,Cancelled,2,20495,8118,2025-03-12,2025-06-22
+BK1739,Corporate,Singapore,Budget,Website,Cash,Cancelled,8,43481,2989,2025-03-24,2025-12-20
+BK1740,Couple,Japan,Standard,Walk-in,Bank Transfer,Confirmed,7,132897,8343,2025-02-26,2025-02-23
+BK1741,Corporate,South Korea,Premium,Referral,Cash,Confirmed,2,118475,1325,2025-12-15,2025-05-05
+BK1742,Couple,Japan,Standard,Walk-in,Cash,Pending,2,72042,9493,2025-09-28,2025-09-30
+BK1743,Corporate,Japan,Premium,Travel Fair,Credit Card,Cancelled,9,64476,9903,2025-04-21,2025-09-25
+BK1744,Family,Japan,Standard,Walk-in,Credit Card,Pending,6,43552,5127,2025-12-23,2026-03-14
+BK1745,Family,Hong Kong,Standard,Travel Fair,GCash,Cancelled,5,84093,8998,2025-03-17,2026-03-18
+BK1746,Family,Australia,Budget,Travel Fair,Cash,Cancelled,10,84123,2722,2025-06-07,2025-03-26
+BK1747,Family,Japan,Luxury,Travel Fair,GCash,Pending,6,31535,4656,2025-01-20,2025-06-18
+BK1748,Solo,Hong Kong,Luxury,Referral,Bank Transfer,Cancelled,9,81490,1325,2025-05-11,2025-12-30
+BK1749,Family,Singapore,Premium,Walk-in,Cash,Cancelled,7,61562,4133,2025-11-25,2025-10-30
+BK1750,Group,South Korea,Luxury,Walk-in,Cash,Cancelled,10,134042,9351,2025-05-02,2025-03-13
+BK1751,Group,Australia,Standard,Referral,Bank Transfer,Confirmed,10,104080,2869,2025-02-10,2025-05-09
+BK1752,Solo,South Korea,Standard,Website,Bank Transfer,Pending,9,56269,1242,2025-06-16,2025-08-02
+BK1753,Family,Australia,Budget,Facebook,GCash,Confirmed,4,95674,8539,2025-05-10,2025-06-08
+BK1754,Family,South Korea,Budget,Walk-in,GCash,Pending,2,57462,1831,2025-01-23,2025-09-17
+BK1755,Family,Australia,Luxury,Facebook,Bank Transfer,Pending,8,149199,1569,2025-10-06,2025-12-14
+BK1756,Corporate,South Korea,Premium,Referral,GCash,Cancelled,4,38147,7246,2025-09-08,2025-04-27
+BK1757,Couple,South Korea,Luxury,Website,Bank Transfer,Pending,9,92095,1918,2025-01-09,2025-10-14
+BK1758,Corporate,South Korea,Luxury,Website,Cash,Confirmed,4,105925,6416,2025-01-13,2025-08-28
+BK1759,Couple,South Korea,Luxury,Website,Cash,Confirmed,8,81381,3232,2025-11-03,2025-09-03
+BK1760,Family,Singapore,Luxury,Referral,Credit Card,Confirmed,9,114468,3758,2025-11-16,2026-02-09
+BK1761,Family,Japan,Standard,Travel Fair,Cash,Pending,9,78749,5997,2025-02-21,2025-05-11
+BK1762,Corporate,Thailand,Premium,Travel Fair,Bank Transfer,Confirmed,10,28731,2355,2025-07-28,2025-03-21
+BK1763,Corporate,Hong Kong,Standard,Facebook,GCash,Pending,4,139647,9589,2025-02-07,2025-08-20
+BK1764,Couple,Thailand,Premium,Travel Fair,Credit Card,Confirmed,1,66024,1824,2025-04-10,2025-10-16
+BK1765,Group,Thailand,Budget,Travel Fair,GCash,Confirmed,3,131712,7280,2025-07-12,2026-02-11
+BK1766,Couple,Australia,Luxury,Website,Bank Transfer,Pending,9,116121,4060,2025-07-10,2025-07-28
+BK1767,Corporate,Japan,Standard,Website,Cash,Confirmed,4,18832,5324,2025-02-20,2025-10-03
+BK1768,Corporate,Australia,Premium,Facebook,Credit Card,Cancelled,5,47332,404,2025-05-21,2025-06-03
+BK1769,Solo,Japan,Budget,Walk-in,Bank Transfer,Pending,7,27467,1721,2025-06-17,2026-01-08
+BK1770,Corporate,Japan,Budget,Facebook,Credit Card,Pending,5,56025,5316,2025-11-07,2025-07-21
+BK1771,Solo,South Korea,Luxury,Facebook,Credit Card,Pending,4,92994,3845,2025-04-19,2025-12-30
+BK1772,Group,Singapore,Premium,Referral,Cash,Cancelled,2,109202,4210,2025-07-26,2025-06-16
+BK1773,Couple,South Korea,Standard,Referral,Bank Transfer,Pending,2,58481,64,2025-10-27,2025-03-31
+BK1774,Couple,Singapore,Luxury,Facebook,GCash,Confirmed,4,148653,9491,2025-04-20,2025-08-12
+BK1775,Solo,Australia,Standard,Facebook,Credit Card,Confirmed,10,90118,6382,2025-07-15,2025-10-26
+BK1776,Couple,Singapore,Budget,Facebook,Credit Card,Confirmed,10,139010,9607,2025-06-01,2025-10-18
+BK1777,Corporate,Australia,Standard,Travel Fair,GCash,Pending,9,138714,968,2025-08-31,2026-02-08
+BK1778,Family,Thailand,Standard,Referral,Bank Transfer,Confirmed,8,99363,368,2025-05-08,2025-05-06
+BK1779,Solo,Thailand,Luxury,Facebook,Credit Card,Pending,3,138607,8424,2025-04-15,2025-06-05
+BK1780,Couple,Singapore,Standard,Website,Credit Card,Confirmed,9,78044,2242,2025-01-10,2025-03-13
+BK1781,Solo,Singapore,Luxury,Website,Credit Card,Cancelled,5,26814,5002,2025-12-22,2026-02-14
+BK1782,Solo,Australia,Budget,Travel Fair,Bank Transfer,Cancelled,3,114340,3083,2025-05-28,2025-10-12
+BK1783,Family,South Korea,Luxury,Travel Fair,Bank Transfer,Cancelled,5,25024,8073,2025-12-31,2025-02-07
+BK1784,Corporate,Australia,Luxury,Walk-in,GCash,Cancelled,10,124236,9112,2025-12-30,2025-09-04
+BK1785,Solo,South Korea,Premium,Walk-in,Bank Transfer,Pending,4,72836,8880,2025-05-20,2025-04-10
+BK1786,Couple,Thailand,Standard,Walk-in,Bank Transfer,Confirmed,8,22435,1469,2025-07-09,2025-04-10
+BK1787,Group,Japan,Budget,Travel Fair,Cash,Cancelled,5,85601,4725,2025-04-04,2025-04-22
+BK1788,Solo,Singapore,Luxury,Travel Fair,GCash,Pending,10,135871,4259,2025-08-17,2025-03-02
+BK1789,Solo,South Korea,Budget,Travel Fair,Credit Card,Cancelled,8,149479,3622,2025-03-04,2025-04-14
+BK1790,Family,Australia,Premium,Website,Bank Transfer,Cancelled,9,113943,823,2025-12-06,2025-10-20
+BK1791,Corporate,Thailand,Standard,Travel Fair,Credit Card,Pending,4,47940,3431,2025-01-25,2025-04-30
+BK1792,Group,South Korea,Luxury,Website,Credit Card,Pending,7,20666,6528,2025-09-25,2026-03-10
+BK1793,Couple,Australia,Standard,Walk-in,Cash,Confirmed,2,52122,4151,2025-10-08,2025-08-27
+BK1794,Group,Singapore,Premium,Walk-in,Bank Transfer,Confirmed,6,133647,4213,2025-01-11,2025-09-01
+BK1795,Couple,Singapore,Premium,Walk-in,GCash,Cancelled,8,144753,7420,2025-11-16,2025-12-19
+BK1796,Corporate,Hong Kong,Budget,Facebook,Bank Transfer,Cancelled,7,138402,8989,2025-07-20,2025-10-24
+BK1797,Couple,Japan,Luxury,Facebook,Credit Card,Confirmed,7,116190,779,2025-05-06,2026-03-07
+BK1798,Family,Hong Kong,Budget,Referral,GCash,Confirmed,8,115468,2892,2025-11-02,2025-11-20
+BK1799,Family,Thailand,Premium,Referral,Bank Transfer,Pending,7,144207,5534,2025-07-09,2025-08-26
+BK1800,Family,South Korea,Standard,Referral,Credit Card,Confirmed,5,41505,3306,2025-03-30,2025-12-30
+BK1801,Family,Thailand,Budget,Facebook,Credit Card,Confirmed,7,51713,2902,2025-12-21,2025-04-18
+BK1802,Group,Australia,Budget,Facebook,Cash,Cancelled,10,58169,3718,2025-04-26,2025-11-15
+BK1803,Corporate,Singapore,Standard,Referral,Cash,Confirmed,3,92511,21,2025-12-18,2025-03-19
+BK1804,Couple,Hong Kong,Budget,Referral,Cash,Cancelled,5,55522,1500,2025-06-26,2025-05-21
+BK1805,Couple,Hong Kong,Standard,Travel Fair,Credit Card,Confirmed,7,114397,9034,2025-01-14,2025-08-19
+BK1806,Family,Hong Kong,Luxury,Referral,Bank Transfer,Pending,9,18880,9952,2025-09-14,2025-08-29
+BK1807,Family,Thailand,Standard,Travel Fair,Cash,Confirmed,2,58539,3641,2025-07-28,2026-02-11
+BK1808,Solo,Singapore,Luxury,Website,Bank Transfer,Confirmed,4,29799,5212,2025-10-08,2026-03-27
+BK1809,Corporate,South Korea,Standard,Facebook,Cash,Confirmed,7,119843,191,2025-11-24,2025-07-04
+BK1810,Group,Australia,Premium,Referral,GCash,Cancelled,1,63784,8587,2025-11-21,2025-02-10
+BK1811,Couple,South Korea,Premium,Facebook,GCash,Pending,2,128034,7174,2025-04-15,2026-03-22
+BK1812,Solo,Thailand,Luxury,Facebook,Cash,Confirmed,9,69362,5114,2025-05-27,2026-01-19
+BK1813,Solo,Australia,Luxury,Facebook,Credit Card,Cancelled,10,68997,4662,2025-10-06,2025-07-07
+BK1814,Couple,Hong Kong,Premium,Website,Cash,Pending,7,117399,4326,2025-01-09,2025-10-19
+BK1815,Group,Japan,Luxury,Walk-in,Cash,Cancelled,10,29549,9065,2025-04-28,2025-04-18
+BK1816,Solo,Thailand,Standard,Referral,Credit Card,Cancelled,7,71920,4335,2025-04-04,2025-10-15
+BK1817,Solo,Thailand,Standard,Walk-in,GCash,Pending,6,108860,8281,2025-05-24,2025-06-11
+BK1818,Corporate,Singapore,Premium,Walk-in,Bank Transfer,Confirmed,3,39624,8648,2025-10-16,2025-04-08
+BK1819,Group,South Korea,Budget,Walk-in,Cash,Cancelled,10,61705,9196,2025-01-14,2025-09-16
+BK1820,Solo,Thailand,Standard,Facebook,Credit Card,Cancelled,3,104326,5494,2025-09-14,2025-07-13
+BK1821,Group,Thailand,Luxury,Travel Fair,Cash,Confirmed,2,75390,8536,2025-12-12,2025-02-15
+BK1822,Couple,Hong Kong,Budget,Facebook,Credit Card,Confirmed,6,83369,2711,2025-07-05,2025-09-20
+BK1823,Family,Hong Kong,Budget,Facebook,Bank Transfer,Pending,4,24589,7595,2025-12-11,2025-08-14
+BK1824,Solo,Australia,Standard,Walk-in,Bank Transfer,Pending,5,128012,6273,2025-07-26,2026-01-15
+BK1825,Corporate,Japan,Standard,Facebook,GCash,Pending,3,88181,6284,2025-12-12,2025-03-02
+BK1826,Couple,Singapore,Budget,Walk-in,Credit Card,Confirmed,6,138711,9308,2025-06-21,2026-01-25
+BK1827,Group,Japan,Budget,Travel Fair,Credit Card,Cancelled,3,91425,8817,2025-09-27,2026-01-04
+BK1828,Couple,Australia,Premium,Referral,GCash,Cancelled,8,30994,3994,2025-08-09,2025-12-28
+BK1829,Solo,Hong Kong,Luxury,Walk-in,GCash,Pending,9,126915,1678,2025-06-01,2025-12-13
+BK1830,Group,South Korea,Premium,Travel Fair,Credit Card,Confirmed,4,137961,8414,2025-04-21,2025-11-23
+BK1831,Family,Hong Kong,Standard,Referral,GCash,Cancelled,9,119672,743,2025-07-02,2026-03-20
+BK1832,Couple,Singapore,Premium,Website,Bank Transfer,Pending,7,41639,462,2025-12-05,2025-12-27
+BK1833,Solo,Hong Kong,Premium,Walk-in,Cash,Cancelled,3,32205,1568,2025-03-13,2025-09-08
+BK1834,Corporate,Singapore,Premium,Walk-in,Bank Transfer,Cancelled,7,71677,1736,2025-10-10,2026-02-12
+BK1835,Group,Singapore,Premium,Website,GCash,Confirmed,1,47930,7903,2025-03-15,2025-06-27
+BK1836,Couple,Singapore,Luxury,Website,Credit Card,Confirmed,3,88313,7002,2025-12-21,2025-10-17
+BK1837,Couple,Australia,Luxury,Walk-in,Credit Card,Cancelled,6,128153,8856,2025-08-03,2025-11-19
+BK1838,Family,Singapore,Budget,Website,Bank Transfer,Pending,4,33316,1356,2025-11-24,2025-11-26
+BK1839,Family,Singapore,Standard,Facebook,Credit Card,Confirmed,7,111058,1014,2025-01-23,2025-06-23
+BK1840,Corporate,South Korea,Premium,Referral,GCash,Cancelled,3,102876,1054,2025-03-09,2025-09-23
+BK1841,Corporate,Japan,Budget,Referral,Bank Transfer,Confirmed,1,100366,1764,2025-12-28,2025-05-26
+BK1842,Solo,Thailand,Budget,Referral,Credit Card,Confirmed,9,28403,6009,2025-04-03,2026-01-31
+BK1843,Solo,Japan,Budget,Facebook,Cash,Confirmed,6,95052,4458,2025-11-17,2025-05-01
+BK1844,Corporate,Singapore,Luxury,Website,Cash,Cancelled,8,88495,9604,2025-11-20,2025-08-27
+BK1845,Corporate,South Korea,Premium,Travel Fair,GCash,Pending,3,111090,667,2025-03-04,2025-07-14
+BK1846,Group,Hong Kong,Premium,Website,Credit Card,Pending,8,51701,3370,2025-08-12,2025-04-25
+BK1847,Family,South Korea,Standard,Walk-in,GCash,Pending,2,149457,5976,2025-08-13,2025-04-18
+BK1848,Solo,Singapore,Premium,Referral,Bank Transfer,Confirmed,4,72241,1394,2025-12-12,2025-07-11
+BK1849,Family,South Korea,Premium,Website,Cash,Cancelled,3,80030,8290,2025-12-03,2025-02-05
+BK1850,Family,South Korea,Budget,Travel Fair,Bank Transfer,Confirmed,10,120185,4070,2025-04-13,2025-04-19
+BK1851,Corporate,Singapore,Standard,Walk-in,Credit Card,Pending,1,51404,6982,2025-08-03,2025-05-02
+BK1852,Group,Australia,Premium,Facebook,GCash,Pending,7,70182,8613,2025-07-11,2025-04-28
+BK1853,Couple,South Korea,Luxury,Facebook,GCash,Cancelled,10,47991,5599,2025-06-09,2025-10-28
+BK1854,Group,Thailand,Premium,Travel Fair,GCash,Confirmed,2,119601,3650,2025-07-26,2025-05-15
+BK1855,Group,Thailand,Budget,Walk-in,Bank Transfer,Pending,4,80886,9324,2025-09-26,2026-01-05
+BK1856,Family,South Korea,Luxury,Referral,Cash,Cancelled,9,137002,9894,2025-07-13,2025-07-25
+BK1857,Group,Australia,Budget,Website,Bank Transfer,Confirmed,6,98848,3620,2025-06-01,2025-03-26
+BK1858,Solo,Hong Kong,Premium,Walk-in,Bank Transfer,Confirmed,8,72692,3190,2025-08-25,2026-02-23
+BK1859,Family,Singapore,Luxury,Facebook,Credit Card,Pending,2,52500,8789,2025-03-29,2025-08-30
+BK1860,Solo,Thailand,Standard,Travel Fair,Credit Card,Pending,7,48785,391,2025-01-11,2025-05-06
+BK1861,Couple,Hong Kong,Standard,Travel Fair,Credit Card,Confirmed,6,99146,1075,2025-07-06,2025-09-11
+BK1862,Family,South Korea,Luxury,Website,Cash,Confirmed,9,62997,2650,2025-08-02,2025-02-09
+BK1863,Couple,Hong Kong,Luxury,Travel Fair,Cash,Pending,7,22170,2384,2025-01-15,2025-03-25
+BK1864,Family,Japan,Budget,Travel Fair,Credit Card,Confirmed,1,86743,809,2025-09-23,2025-04-18
+BK1865,Corporate,Thailand,Luxury,Walk-in,Credit Card,Pending,8,50187,8047,2025-10-24,2025-08-25
+BK1866,Group,South Korea,Budget,Referral,Cash,Confirmed,10,147965,5501,2025-03-14,2025-12-13
+BK1867,Corporate,Singapore,Premium,Website,GCash,Pending,3,53090,6895,2025-02-21,2025-11-29
+BK1868,Couple,Australia,Budget,Walk-in,Cash,Cancelled,2,74412,1159,2025-05-08,2025-12-07
+BK1869,Group,South Korea,Luxury,Referral,Cash,Pending,3,71030,7574,2025-01-28,2025-12-27
+BK1870,Family,Singapore,Luxury,Walk-in,Cash,Pending,6,32509,1531,2025-03-06,2025-05-23
+BK1871,Group,Australia,Premium,Walk-in,Credit Card,Cancelled,3,83653,5481,2025-01-17,2026-01-17
+BK1872,Solo,Australia,Luxury,Travel Fair,GCash,Confirmed,10,144626,7548,2025-12-17,2025-07-15
+BK1873,Group,South Korea,Luxury,Referral,Cash,Cancelled,5,19042,4976,2025-05-18,2025-11-06
+BK1874,Solo,Hong Kong,Standard,Website,Credit Card,Pending,6,52201,5695,2025-11-15,2025-02-27
+BK1875,Group,Hong Kong,Standard,Website,Bank Transfer,Confirmed,8,29016,8445,2025-08-17,2025-04-11
+BK1876,Solo,Australia,Premium,Referral,Bank Transfer,Cancelled,7,40022,3548,2025-09-11,2025-09-06
+BK1877,Couple,Hong Kong,Budget,Travel Fair,Cash,Confirmed,8,42938,6163,2025-07-29,2026-01-31
+BK1878,Corporate,Japan,Standard,Facebook,Bank Transfer,Confirmed,3,133171,6671,2025-10-21,2025-08-08
+BK1879,Family,Australia,Budget,Walk-in,GCash,Cancelled,4,76720,5264,2025-08-19,2025-12-30
+BK1880,Group,Australia,Luxury,Travel Fair,Bank Transfer,Confirmed,6,120514,1231,2025-08-29,2025-12-03
+BK1881,Corporate,Singapore,Standard,Referral,Bank Transfer,Cancelled,7,148058,2423,2025-03-11,2025-06-04
+BK1882,Family,Hong Kong,Premium,Walk-in,GCash,Pending,9,91478,8071,2025-04-14,2025-02-19
+BK1883,Family,Australia,Premium,Website,Cash,Confirmed,1,142101,4261,2025-07-23,2025-10-15
+BK1884,Solo,Japan,Premium,Facebook,Cash,Pending,8,109699,9765,2025-02-22,2025-11-23
+BK1885,Couple,Singapore,Standard,Website,GCash,Pending,8,114273,2908,2025-11-26,2026-03-23
+BK1886,Couple,South Korea,Budget,Referral,GCash,Confirmed,6,78745,4712,2025-02-23,2025-02-22
+BK1887,Corporate,Australia,Luxury,Walk-in,GCash,Cancelled,4,147283,6755,2025-10-03,2026-02-03
+BK1888,Couple,Japan,Budget,Referral,Bank Transfer,Confirmed,3,146301,9817,2025-12-01,2025-03-12
+BK1889,Group,Thailand,Budget,Walk-in,GCash,Pending,3,133972,3883,2025-01-31,2025-03-10
+BK1890,Couple,Japan,Luxury,Travel Fair,Credit Card,Pending,6,116489,3515,2025-05-15,2025-03-20
+BK1891,Corporate,Japan,Luxury,Facebook,Bank Transfer,Cancelled,8,46819,3403,2025-02-27,2025-08-02
+BK1892,Couple,Singapore,Standard,Travel Fair,Cash,Confirmed,7,62779,4598,2025-04-15,2025-04-16
+BK1893,Group,South Korea,Standard,Travel Fair,Cash,Pending,1,107244,5008,2025-09-23,2025-08-28
+BK1894,Solo,Thailand,Standard,Referral,Cash,Pending,6,80584,6222,2025-01-10,2025-08-02
+BK1895,Corporate,Hong Kong,Standard,Facebook,Bank Transfer,Pending,7,73032,4009,2025-09-10,2025-05-18
+BK1896,Solo,Hong Kong,Standard,Walk-in,Credit Card,Cancelled,7,130074,2735,2025-10-22,2025-08-07
+BK1897,Solo,Japan,Luxury,Walk-in,GCash,Pending,9,114273,4491,2025-06-05,2025-10-22
+BK1898,Solo,Singapore,Budget,Website,GCash,Pending,10,43036,8593,2025-06-07,2025-04-27
+BK1899,Family,Singapore,Standard,Walk-in,Cash,Confirmed,5,86356,974,2025-02-06,2025-12-21
+BK1900,Family,Hong Kong,Standard,Referral,Cash,Confirmed,1,18052,223,2025-04-29,2025-12-28
+BK1901,Solo,Thailand,Budget,Travel Fair,Bank Transfer,Pending,2,59377,4613,2025-03-08,2025-06-17
+BK1902,Corporate,South Korea,Standard,Travel Fair,Credit Card,Pending,4,82819,6777,2025-08-30,2026-01-12
+BK1903,Group,Thailand,Budget,Travel Fair,GCash,Confirmed,5,128689,8427,2025-10-26,2026-02-21
+BK1904,Group,Australia,Budget,Facebook,Bank Transfer,Cancelled,9,45461,4211,2025-08-01,2026-01-02
+BK1905,Couple,Australia,Luxury,Walk-in,GCash,Cancelled,1,35750,225,2025-11-04,2025-05-06
+BK1906,Corporate,South Korea,Premium,Referral,Cash,Cancelled,3,24472,8183,2025-04-11,2025-12-23
+BK1907,Family,Hong Kong,Luxury,Facebook,GCash,Cancelled,5,84263,4277,2025-02-25,2025-10-03
+BK1908,Solo,South Korea,Premium,Website,Credit Card,Cancelled,3,127036,1341,2025-11-28,2025-05-01
+BK1909,Couple,Singapore,Premium,Referral,Credit Card,Cancelled,4,40523,4036,2025-11-20,2025-03-31
+BK1910,Group,Australia,Premium,Referral,Cash,Cancelled,3,118262,8401,2025-08-27,2026-03-10
+BK1911,Family,Japan,Standard,Referral,Credit Card,Cancelled,4,81060,3727,2025-08-19,2025-02-28
+BK1912,Family,Japan,Luxury,Travel Fair,Credit Card,Confirmed,1,24079,3928,2025-12-28,2025-04-13
+BK1913,Solo,Hong Kong,Premium,Referral,Bank Transfer,Cancelled,8,75726,2803,2025-04-02,2025-10-28
+BK1914,Group,Singapore,Budget,Walk-in,GCash,Cancelled,4,107906,9301,2025-10-06,2025-02-24
+BK1915,Corporate,Thailand,Standard,Referral,Cash,Cancelled,7,31532,6558,2025-04-19,2025-05-23
+BK1916,Family,Singapore,Luxury,Travel Fair,Cash,Pending,2,137689,393,2025-11-13,2025-11-27
+BK1917,Solo,Japan,Premium,Referral,Cash,Confirmed,2,58162,6839,2025-06-17,2025-03-28
+BK1918,Corporate,Japan,Budget,Website,Cash,Confirmed,6,149821,9035,2025-10-27,2025-09-11
+BK1919,Group,Australia,Luxury,Website,Cash,Confirmed,2,26353,9716,2025-08-06,2025-05-31
+BK1920,Family,Singapore,Luxury,Travel Fair,Credit Card,Cancelled,6,127313,8795,2025-08-10,2025-07-29
+BK1921,Corporate,Singapore,Standard,Walk-in,Bank Transfer,Cancelled,2,43477,581,2025-06-10,2025-11-15
+BK1922,Corporate,Japan,Luxury,Walk-in,Cash,Pending,4,101373,132,2025-01-16,2025-11-08
+BK1923,Corporate,Thailand,Standard,Facebook,Bank Transfer,Confirmed,7,19551,2838,2025-10-05,2026-02-07
+BK1924,Family,Hong Kong,Premium,Travel Fair,Bank Transfer,Cancelled,8,83359,3385,2025-02-26,2025-08-08
+BK1925,Family,Hong Kong,Standard,Referral,Credit Card,Confirmed,3,141150,3770,2025-03-03,2025-04-07
+BK1926,Couple,Singapore,Budget,Travel Fair,Cash,Pending,9,62636,2268,2025-12-29,2025-11-25
+BK1927,Group,Hong Kong,Standard,Facebook,Credit Card,Pending,2,44685,975,2025-11-23,2026-03-27
+BK1928,Solo,Japan,Budget,Travel Fair,Cash,Pending,8,66134,7605,2025-08-30,2025-10-07
+BK1929,Corporate,Japan,Standard,Travel Fair,Credit Card,Confirmed,8,103916,7213,2025-03-31,2025-04-17
+BK1930,Couple,Singapore,Luxury,Facebook,Bank Transfer,Cancelled,4,122967,9735,2025-03-13,2025-06-17
+BK1931,Solo,Singapore,Premium,Walk-in,Cash,Cancelled,1,109455,2835,2025-11-22,2025-07-14
+BK1932,Couple,Australia,Budget,Referral,GCash,Pending,1,64756,2738,2025-01-30,2025-09-21
+BK1933,Family,Singapore,Standard,Facebook,Bank Transfer,Cancelled,2,137863,9549,2025-12-25,2025-10-13
+BK1934,Corporate,Thailand,Standard,Website,GCash,Pending,9,76192,4134,2025-10-15,2025-11-21
+BK1935,Solo,Hong Kong,Standard,Walk-in,Bank Transfer,Confirmed,2,63733,9508,2025-03-27,2026-03-24
+BK1936,Solo,Singapore,Luxury,Website,Credit Card,Pending,2,40993,6833,2025-08-22,2025-07-20
+BK1937,Solo,South Korea,Luxury,Walk-in,Cash,Confirmed,6,39143,8353,2025-08-23,2025-12-14
+BK1938,Solo,Australia,Budget,Referral,Bank Transfer,Pending,7,122044,1909,2025-11-09,2025-07-24
+BK1939,Solo,South Korea,Budget,Referral,Credit Card,Cancelled,7,143406,9319,2025-12-31,2026-01-11
+BK1940,Couple,Japan,Luxury,Travel Fair,Cash,Cancelled,9,84351,9850,2025-09-22,2025-02-18
+BK1941,Corporate,Hong Kong,Budget,Website,Cash,Pending,6,85309,1963,2025-10-14,2025-04-11
+BK1942,Family,Singapore,Premium,Walk-in,Bank Transfer,Cancelled,8,134156,5153,2025-11-23,2026-01-04
+BK1943,Family,South Korea,Premium,Referral,Cash,Cancelled,6,91000,966,2025-09-26,2025-05-27
+BK1944,Family,Hong Kong,Luxury,Facebook,Bank Transfer,Cancelled,2,36576,889,2025-07-05,2025-04-21
+BK1945,Family,Japan,Budget,Referral,Cash,Confirmed,1,18320,3061,2025-05-11,2025-02-15
+BK1946,Couple,Thailand,Standard,Facebook,GCash,Cancelled,5,118002,6461,2025-10-18,2025-07-26
+BK1947,Group,Australia,Premium,Walk-in,Credit Card,Confirmed,9,41572,6166,2025-10-04,2025-10-27
+BK1948,Corporate,Hong Kong,Luxury,Referral,GCash,Pending,8,32948,6967,2025-11-16,2025-05-30
+BK1949,Solo,Hong Kong,Budget,Referral,Bank Transfer,Cancelled,4,131528,9858,2025-12-17,2025-11-26
+BK1950,Group,Thailand,Luxury,Walk-in,GCash,Cancelled,5,104051,8101,2025-06-29,2025-08-07
+BK1951,Family,Hong Kong,Standard,Referral,Bank Transfer,Cancelled,5,42867,7379,2025-10-17,2025-03-29
+BK1952,Group,Japan,Premium,Facebook,Cash,Pending,6,59678,9633,2025-06-12,2025-08-18
+BK1953,Corporate,Japan,Luxury,Referral,Cash,Confirmed,3,122561,7280,2025-09-28,2025-02-17
+BK1954,Solo,Thailand,Luxury,Website,Bank Transfer,Confirmed,5,27963,1067,2025-04-06,2025-11-15
+BK1955,Solo,Australia,Luxury,Travel Fair,GCash,Cancelled,2,64434,4223,2025-09-19,2026-03-13
+BK1956,Corporate,Singapore,Standard,Facebook,Cash,Pending,10,81617,9018,2025-12-31,2025-03-27
+BK1957,Corporate,South Korea,Luxury,Website,Credit Card,Pending,1,132569,4607,2025-12-19,2025-10-27
+BK1958,Family,Singapore,Standard,Walk-in,Cash,Pending,1,112352,3985,2025-10-15,2025-11-30
+BK1959,Solo,Hong Kong,Standard,Facebook,Credit Card,Pending,10,94732,3179,2025-03-24,2025-04-28
+BK1960,Group,South Korea,Standard,Travel Fair,GCash,Pending,7,122648,4538,2025-08-13,2025-12-15
+BK1961,Couple,Thailand,Premium,Travel Fair,Credit Card,Confirmed,2,96494,2362,2025-08-11,2025-03-01
+BK1962,Couple,Thailand,Premium,Walk-in,Credit Card,Confirmed,4,92225,2224,2025-04-28,2025-02-22
+BK1963,Corporate,Australia,Luxury,Walk-in,Credit Card,Confirmed,5,97867,6371,2025-07-11,2025-12-18
+BK1964,Family,South Korea,Luxury,Facebook,Credit Card,Cancelled,7,93972,1726,2025-03-20,2025-11-12
+BK1965,Couple,Japan,Premium,Referral,Cash,Pending,2,111261,5791,2025-03-19,2025-03-20
+BK1966,Solo,South Korea,Budget,Walk-in,Credit Card,Cancelled,6,105748,8073,2025-05-27,2025-02-05
+BK1967,Corporate,Hong Kong,Premium,Referral,Cash,Pending,1,139481,8458,2025-04-17,2025-10-08
+BK1968,Group,Japan,Standard,Website,Credit Card,Confirmed,7,144529,7013,2025-09-28,2025-07-13
+BK1969,Corporate,Thailand,Premium,Travel Fair,Bank Transfer,Cancelled,9,17251,837,2025-09-01,2025-08-21
+BK1970,Group,South Korea,Standard,Referral,GCash,Confirmed,5,114108,4584,2025-03-14,2025-05-12
+BK1971,Corporate,Singapore,Luxury,Travel Fair,Credit Card,Pending,5,112382,686,2025-12-23,2025-04-12
+BK1972,Corporate,Australia,Budget,Referral,Bank Transfer,Pending,4,24583,356,2025-12-20,2025-07-13
+BK1973,Corporate,Singapore,Luxury,Website,Credit Card,Pending,3,65387,9063,2025-01-26,2025-07-23
+BK1974,Group,Australia,Standard,Walk-in,Credit Card,Confirmed,9,38104,4647,2025-07-29,2025-06-21
+BK1975,Group,Hong Kong,Standard,Website,Credit Card,Pending,5,27224,4418,2025-04-02,2025-06-18
+BK1976,Corporate,Singapore,Standard,Walk-in,Bank Transfer,Confirmed,8,75624,6642,2025-05-05,2025-04-07
+BK1977,Couple,South Korea,Budget,Walk-in,GCash,Cancelled,9,119320,3391,2025-03-14,2025-08-17
+BK1978,Family,South Korea,Premium,Travel Fair,Bank Transfer,Pending,5,93572,4357,2025-05-03,2025-12-25
+BK1979,Family,Singapore,Luxury,Website,GCash,Pending,10,100469,4879,2025-11-05,2025-09-16
+BK1980,Family,South Korea,Luxury,Referral,Credit Card,Pending,9,92928,5319,2025-07-03,2025-11-08
+BK1981,Group,Hong Kong,Premium,Website,Cash,Cancelled,2,19141,2739,2025-07-06,2025-07-22
+BK1982,Group,Japan,Luxury,Travel Fair,Credit Card,Pending,9,85871,9510,2025-07-17,2025-12-13
+BK1983,Couple,Hong Kong,Budget,Walk-in,GCash,Confirmed,4,61015,9727,2025-03-19,2025-03-12
+BK1984,Family,Australia,Luxury,Travel Fair,Bank Transfer,Confirmed,6,74902,4784,2025-12-14,2025-02-07
+BK1985,Family,Hong Kong,Standard,Facebook,Credit Card,Pending,6,20577,9964,2025-07-05,2025-07-24
+BK1986,Corporate,Australia,Premium,Facebook,Bank Transfer,Pending,6,35002,877,2025-12-10,2025-07-01
+BK1987,Group,South Korea,Budget,Referral,Bank Transfer,Cancelled,2,65711,2870,2025-09-10,2025-08-30
+BK1988,Family,Japan,Premium,Travel Fair,Bank Transfer,Cancelled,7,54451,292,2025-01-13,2025-11-29
+BK1989,Couple,South Korea,Budget,Referral,Credit Card,Cancelled,6,49831,9843,2025-10-26,2025-04-27
+BK1990,Couple,Thailand,Standard,Referral,Bank Transfer,Pending,1,111498,8728,2025-03-17,2026-03-04
+BK1991,Family,South Korea,Premium,Facebook,Bank Transfer,Cancelled,2,143949,2686,2025-02-20,2025-10-11
+BK1992,Group,Australia,Luxury,Referral,Credit Card,Cancelled,7,110119,233,2025-10-02,2025-02-21
+BK1993,Couple,South Korea,Budget,Facebook,Bank Transfer,Confirmed,1,81830,2374,2025-05-29,2025-10-15
+BK1994,Corporate,South Korea,Premium,Walk-in,Credit Card,Cancelled,1,95632,2272,2025-08-07,2026-02-14
+BK1995,Couple,Japan,Luxury,Travel Fair,GCash,Confirmed,1,51833,966,2025-05-02,2026-03-10
+BK1996,Solo,South Korea,Premium,Referral,GCash,Confirmed,8,39398,889,2025-07-30,2026-02-16
+BK1997,Solo,Japan,Premium,Facebook,GCash,Cancelled,4,76554,3863,2025-10-07,2025-03-05
+BK1998,Group,Singapore,Premium,Website,Bank Transfer,Confirmed,4,65755,6154,2025-01-26,2025-10-18
+BK1999,Family,Thailand,Budget,Referral,Cash,Pending,2,79994,3400,2025-06-22,2025-09-22
